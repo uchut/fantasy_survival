@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 288f49a7b67bb3d49bc865cad63bdece
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 9100000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 311202
+  packageName: Animated 2d Evolution Plant Pack 1
+  packageVersion: 1.0
+  assetPath: Assets/BlackBirdTeam/PlantPack1/SpriteSheet/PoisonMonster/PoisonMonster1/animationClip/idle_243x227_0.controller
+  uploadId: 733000

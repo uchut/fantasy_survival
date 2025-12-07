@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: d2961d1b66d3e8946bf3dd72f2abc093
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 9100000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 311202
+  packageName: Animated 2d Evolution Plant Pack 1
+  packageVersion: 1.0
+  assetPath: Assets/BlackBirdTeam/PlantPack1/SpriteSheet/MushroomNinja/MushroomNinja3/animationClip/idle_346x393_0.controller
+  uploadId: 733000

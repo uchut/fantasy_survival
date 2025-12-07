@@ -1,0 +1,613 @@
+fileFormatVersion: 2
+guid: 290d839af7f37d24285dcbbf1069cdde
+TextureImporter:
+  internalIDToNameTable: []
+  externalObjects: {}
+  serializedVersion: 12
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 3
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: Windows Store Apps
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: Server
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: move_519x487_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1461
+        width: 519
+        height: 487
+      alignment: 9
+      pivot: {x: 0.583046, y: 0.04702715}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5aa98fcc3f2f7624fab7826db7cefad7
+      internalID: -2090673030
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: move_519x487_1
+      rect:
+        serializedVersion: 2
+        x: 519
+        y: 1461
+        width: 519
+        height: 487
+      alignment: 9
+      pivot: {x: 0.583046, y: 0.04702715}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 424218c32074d5749ac6561bebf52a27
+      internalID: -267036619
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: move_519x487_2
+      rect:
+        serializedVersion: 2
+        x: 1038
+        y: 1461
+        width: 519
+        height: 487
+      alignment: 9
+      pivot: {x: 0.583046, y: 0.04702715}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2ae2ef5b1ec75ce47a928c978625bfc3
+      internalID: 725865904
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: move_519x487_3
+      rect:
+        serializedVersion: 2
+        x: 1557
+        y: 1461
+        width: 519
+        height: 487
+      alignment: 9
+      pivot: {x: 0.583046, y: 0.04702715}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1231cc72b5b7369458b24f3f63a1220e
+      internalID: -2057745271
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: move_519x487_4
+      rect:
+        serializedVersion: 2
+        x: 2076
+        y: 1461
+        width: 519
+        height: 487
+      alignment: 9
+      pivot: {x: 0.583046, y: 0.04702715}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 55e78a6fe1457d04d932e02bc51d0d14
+      internalID: -1242018982
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: move_519x487_5
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 974
+        width: 519
+        height: 487
+      alignment: 9
+      pivot: {x: 0.583046, y: 0.04702715}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d61318fb6657b084cbcbead61a18d9dd
+      internalID: 1375389746
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: move_519x487_6
+      rect:
+        serializedVersion: 2
+        x: 519
+        y: 974
+        width: 519
+        height: 487
+      alignment: 9
+      pivot: {x: 0.583046, y: 0.04702715}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c3404dc03dd9cfc49a13c24160d726a0
+      internalID: -2031367116
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: move_519x487_7
+      rect:
+        serializedVersion: 2
+        x: 1038
+        y: 974
+        width: 519
+        height: 487
+      alignment: 9
+      pivot: {x: 0.583046, y: 0.04702715}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0ada4680b34cdde45b57a00cbea50fe0
+      internalID: 1517350281
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: move_519x487_8
+      rect:
+        serializedVersion: 2
+        x: 1557
+        y: 974
+        width: 519
+        height: 487
+      alignment: 9
+      pivot: {x: 0.583046, y: 0.04702715}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 13e73d3ac2425244099d2ee0ccb523fb
+      internalID: -873681563
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: move_519x487_9
+      rect:
+        serializedVersion: 2
+        x: 2076
+        y: 974
+        width: 519
+        height: 487
+      alignment: 9
+      pivot: {x: 0.583046, y: 0.04702715}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 295b53fb30eea7243a3ce6a7d34abf73
+      internalID: -1489917245
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: move_519x487_10
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 487
+        width: 519
+        height: 487
+      alignment: 9
+      pivot: {x: 0.583046, y: 0.04702715}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5c391e5243f7ab84f8023f3003d22023
+      internalID: -1870689770
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: move_519x487_11
+      rect:
+        serializedVersion: 2
+        x: 519
+        y: 487
+        width: 519
+        height: 487
+      alignment: 9
+      pivot: {x: 0.583046, y: 0.04702715}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 91d2c073eb8a1e24684ce35abd4b1561
+      internalID: -1402149442
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: move_519x487_12
+      rect:
+        serializedVersion: 2
+        x: 1038
+        y: 487
+        width: 519
+        height: 487
+      alignment: 9
+      pivot: {x: 0.583046, y: 0.04702715}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e225423598a7e5347b05a04966f27d7f
+      internalID: 931355762
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: move_519x487_13
+      rect:
+        serializedVersion: 2
+        x: 1557
+        y: 487
+        width: 519
+        height: 487
+      alignment: 9
+      pivot: {x: 0.583046, y: 0.04702715}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c0f0bd73eeba5284bb5e7f609315e70a
+      internalID: -1731242236
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: move_519x487_14
+      rect:
+        serializedVersion: 2
+        x: 2076
+        y: 487
+        width: 519
+        height: 487
+      alignment: 9
+      pivot: {x: 0.583046, y: 0.04702715}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 235ac07c87c04d448bc8a0f82a0eef14
+      internalID: -837521176
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: move_519x487_15
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 519
+        height: 487
+      alignment: 9
+      pivot: {x: 0.583046, y: 0.04702715}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0963b7a748c7b1d4f9978d514980665b
+      internalID: -6659701
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: move_519x487_16
+      rect:
+        serializedVersion: 2
+        x: 519
+        y: 0
+        width: 519
+        height: 487
+      alignment: 9
+      pivot: {x: 0.583046, y: 0.04702715}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 837b37696a85c8743a9ee5c267fa7694
+      internalID: 929141239
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: move_519x487_17
+      rect:
+        serializedVersion: 2
+        x: 1038
+        y: 0
+        width: 519
+        height: 487
+      alignment: 9
+      pivot: {x: 0.583046, y: 0.04702715}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ce44cfb92248b0744a142946d2bc27d6
+      internalID: 704675159
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: move_519x487_18
+      rect:
+        serializedVersion: 2
+        x: 1557
+        y: 0
+        width: 519
+        height: 487
+      alignment: 9
+      pivot: {x: 0.583046, y: 0.04702715}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 909090d7e3b6b94458f8461a98a63247
+      internalID: 901617739
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: move_519x487_19
+      rect:
+        serializedVersion: 2
+        x: 2076
+        y: 0
+        width: 519
+        height: 487
+      alignment: 9
+      pivot: {x: 0.583046, y: 0.04702715}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: db0003e2f79b6994aae9cc7fc181eee1
+      internalID: -1293760344
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    nameFileIdTable:
+      move_519x487_0: -2090673030
+      move_519x487_1: -267036619
+      move_519x487_10: -1870689770
+      move_519x487_11: -1402149442
+      move_519x487_12: 931355762
+      move_519x487_13: -1731242236
+      move_519x487_14: -837521176
+      move_519x487_15: -6659701
+      move_519x487_16: 929141239
+      move_519x487_17: 704675159
+      move_519x487_18: 901617739
+      move_519x487_19: -1293760344
+      move_519x487_2: 725865904
+      move_519x487_3: -2057745271
+      move_519x487_4: -1242018982
+      move_519x487_5: 1375389746
+      move_519x487_6: -2031367116
+      move_519x487_7: 1517350281
+      move_519x487_8: -873681563
+      move_519x487_9: -1489917245
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 311202
+  packageName: Animated 2d Evolution Plant Pack 1
+  packageVersion: 1.0
+  assetPath: Assets/BlackBirdTeam/PlantPack1/SpriteSheet/Tree/Tree3/move_519x487.png
+  uploadId: 733000

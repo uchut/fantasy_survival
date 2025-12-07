@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 288b6a8c57b1a0b4badaf1b37cb911ff
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 9100000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 311202
+  packageName: Animated 2d Evolution Plant Pack 1
+  packageVersion: 1.0
+  assetPath: Assets/BlackBirdTeam/PlantPack1/SpriteSheet/FlowerQueen/FlowerQueen1/animationClip/idle_197x212_0.controller
+  uploadId: 733000

@@ -1,0 +1,1096 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\toss\\Fantasy_Survival\\Fantasy_Survival\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{3700866B-39CE-4D9C-5E8D-7A982FCC25AD}|Assembly-CSharp.csproj|C:\\toss\\Fantasy_Survival\\Fantasy_Survival\\assets\\scenes\\battlemap\\map\\cellularautomata.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3700866B-39CE-4D9C-5E8D-7A982FCC25AD}|Assembly-CSharp.csproj|solutionrelative:assets\\scenes\\battlemap\\map\\cellularautomata.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3700866B-39CE-4D9C-5E8D-7A982FCC25AD}|Assembly-CSharp.csproj|c:\\toss\\fantasy_survival\\fantasy_survival\\assets\\scenes\\battlemap\\monster.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3700866B-39CE-4D9C-5E8D-7A982FCC25AD}|Assembly-CSharp.csproj|solutionrelative:assets\\scenes\\battlemap\\monster.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3700866B-39CE-4D9C-5E8D-7A982FCC25AD}|Assembly-CSharp.csproj|C:\\toss\\Fantasy_Survival\\Fantasy_Survival\\assets\\scenes\\battlemap\\monsterspawner.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3700866B-39CE-4D9C-5E8D-7A982FCC25AD}|Assembly-CSharp.csproj|solutionrelative:assets\\scenes\\battlemap\\monsterspawner.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3700866B-39CE-4D9C-5E8D-7A982FCC25AD}|Assembly-CSharp.csproj|C:\\toss\\Fantasy_Survival\\Fantasy_Survival\\assets\\scenes\\battlemap\\enemyhealthbar.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3700866B-39CE-4D9C-5E8D-7A982FCC25AD}|Assembly-CSharp.csproj|solutionrelative:assets\\scenes\\battlemap\\enemyhealthbar.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3700866B-39CE-4D9C-5E8D-7A982FCC25AD}|Assembly-CSharp.csproj|C:\\toss\\Fantasy_Survival\\Fantasy_Survival\\assets\\scenes\\loginscene\\loginmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3700866B-39CE-4D9C-5E8D-7A982FCC25AD}|Assembly-CSharp.csproj|solutionrelative:assets\\scenes\\loginscene\\loginmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3700866B-39CE-4D9C-5E8D-7A982FCC25AD}|Assembly-CSharp.csproj|C:\\toss\\Fantasy_Survival\\Fantasy_Survival\\assets\\scenes\\battlemap\\playerattack.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3700866B-39CE-4D9C-5E8D-7A982FCC25AD}|Assembly-CSharp.csproj|solutionrelative:assets\\scenes\\battlemap\\playerattack.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3700866B-39CE-4D9C-5E8D-7A982FCC25AD}|Assembly-CSharp.csproj|C:\\toss\\Fantasy_Survival\\Fantasy_Survival\\assets\\scenes\\battlemap\\map\\chapter4\\lavadamage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3700866B-39CE-4D9C-5E8D-7A982FCC25AD}|Assembly-CSharp.csproj|solutionrelative:assets\\scenes\\battlemap\\map\\chapter4\\lavadamage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3700866B-39CE-4D9C-5E8D-7A982FCC25AD}|Assembly-CSharp.csproj|C:\\toss\\Fantasy_Survival\\Fantasy_Survival\\assets\\scenes\\battlemap\\panelmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3700866B-39CE-4D9C-5E8D-7A982FCC25AD}|Assembly-CSharp.csproj|solutionrelative:assets\\scenes\\battlemap\\panelmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3700866B-39CE-4D9C-5E8D-7A982FCC25AD}|Assembly-CSharp.csproj|C:\\toss\\Fantasy_Survival\\Fantasy_Survival\\assets\\scenes\\battlemap\\playerstatmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3700866B-39CE-4D9C-5E8D-7A982FCC25AD}|Assembly-CSharp.csproj|solutionrelative:assets\\scenes\\battlemap\\playerstatmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3700866B-39CE-4D9C-5E8D-7A982FCC25AD}|Assembly-CSharp.csproj|C:\\toss\\Fantasy_Survival\\Fantasy_Survival\\assets\\scenes\\battlemap\\playermovement.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3700866B-39CE-4D9C-5E8D-7A982FCC25AD}|Assembly-CSharp.csproj|solutionrelative:assets\\scenes\\battlemap\\playermovement.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3700866B-39CE-4D9C-5E8D-7A982FCC25AD}|Assembly-CSharp.csproj|C:\\toss\\Fantasy_Survival\\Fantasy_Survival\\assets\\scenes\\battlemap\\boundarytreespawner.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3700866B-39CE-4D9C-5E8D-7A982FCC25AD}|Assembly-CSharp.csproj|solutionrelative:assets\\scenes\\battlemap\\boundarytreespawner.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3700866B-39CE-4D9C-5E8D-7A982FCC25AD}|Assembly-CSharp.csproj|C:\\toss\\Fantasy_Survival\\Fantasy_Survival\\assets\\scenes\\battlemap\\gamemanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3700866B-39CE-4D9C-5E8D-7A982FCC25AD}|Assembly-CSharp.csproj|solutionrelative:assets\\scenes\\battlemap\\gamemanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3700866B-39CE-4D9C-5E8D-7A982FCC25AD}|Assembly-CSharp.csproj|C:\\toss\\Fantasy_Survival\\Fantasy_Survival\\assets\\scenes\\battlemap\\arrowprojectile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3700866B-39CE-4D9C-5E8D-7A982FCC25AD}|Assembly-CSharp.csproj|solutionrelative:assets\\scenes\\battlemap\\arrowprojectile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3700866B-39CE-4D9C-5E8D-7A982FCC25AD}|Assembly-CSharp.csproj|C:\\toss\\Fantasy_Survival\\Fantasy_Survival\\assets\\scenes\\battlemap\\joystick.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3700866B-39CE-4D9C-5E8D-7A982FCC25AD}|Assembly-CSharp.csproj|solutionrelative:assets\\scenes\\battlemap\\joystick.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3700866B-39CE-4D9C-5E8D-7A982FCC25AD}|Assembly-CSharp.csproj|C:\\toss\\Fantasy_Survival\\Fantasy_Survival\\assets\\scenes\\script\\inventorymanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3700866B-39CE-4D9C-5E8D-7A982FCC25AD}|Assembly-CSharp.csproj|solutionrelative:assets\\scenes\\script\\inventorymanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3700866B-39CE-4D9C-5E8D-7A982FCC25AD}|Assembly-CSharp.csproj|C:\\toss\\Fantasy_Survival\\Fantasy_Survival\\assets\\scenes\\battlemap\\monsterstatmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3700866B-39CE-4D9C-5E8D-7A982FCC25AD}|Assembly-CSharp.csproj|solutionrelative:assets\\scenes\\battlemap\\monsterstatmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3700866B-39CE-4D9C-5E8D-7A982FCC25AD}|Assembly-CSharp.csproj|C:\\toss\\Fantasy_Survival\\Fantasy_Survival\\assets\\scenes\\mainscene\\cheat.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3700866B-39CE-4D9C-5E8D-7A982FCC25AD}|Assembly-CSharp.csproj|solutionrelative:assets\\scenes\\mainscene\\cheat.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3700866B-39CE-4D9C-5E8D-7A982FCC25AD}|Assembly-CSharp.csproj|C:\\toss\\Fantasy_Survival\\Fantasy_Survival\\assets\\scenes\\mainscene\\controltext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3700866B-39CE-4D9C-5E8D-7A982FCC25AD}|Assembly-CSharp.csproj|solutionrelative:assets\\scenes\\mainscene\\controltext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3700866B-39CE-4D9C-5E8D-7A982FCC25AD}|Assembly-CSharp.csproj|C:\\toss\\Fantasy_Survival\\Fantasy_Survival\\assets\\scenes\\mainscene\\deleteaccount.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3700866B-39CE-4D9C-5E8D-7A982FCC25AD}|Assembly-CSharp.csproj|solutionrelative:assets\\scenes\\mainscene\\deleteaccount.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3700866B-39CE-4D9C-5E8D-7A982FCC25AD}|Assembly-CSharp.csproj|C:\\toss\\Fantasy_Survival\\Fantasy_Survival\\assets\\scenes\\mainscene\\equipmenttab.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3700866B-39CE-4D9C-5E8D-7A982FCC25AD}|Assembly-CSharp.csproj|solutionrelative:assets\\scenes\\mainscene\\equipmenttab.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3700866B-39CE-4D9C-5E8D-7A982FCC25AD}|Assembly-CSharp.csproj|C:\\toss\\Fantasy_Survival\\Fantasy_Survival\\assets\\scenes\\mainscene\\itemslot.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3700866B-39CE-4D9C-5E8D-7A982FCC25AD}|Assembly-CSharp.csproj|solutionrelative:assets\\scenes\\mainscene\\itemslot.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3700866B-39CE-4D9C-5E8D-7A982FCC25AD}|Assembly-CSharp.csproj|C:\\toss\\Fantasy_Survival\\Fantasy_Survival\\assets\\scenes\\mainscene\\itemdetailpanel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3700866B-39CE-4D9C-5E8D-7A982FCC25AD}|Assembly-CSharp.csproj|solutionrelative:assets\\scenes\\mainscene\\itemdetailpanel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3700866B-39CE-4D9C-5E8D-7A982FCC25AD}|Assembly-CSharp.csproj|C:\\toss\\Fantasy_Survival\\Fantasy_Survival\\assets\\scenes\\mainscene\\inventoryui.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3700866B-39CE-4D9C-5E8D-7A982FCC25AD}|Assembly-CSharp.csproj|solutionrelative:assets\\scenes\\mainscene\\inventoryui.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3700866B-39CE-4D9C-5E8D-7A982FCC25AD}|Assembly-CSharp.csproj|C:\\toss\\Fantasy_Survival\\Fantasy_Survival\\assets\\scenes\\mainscene\\equipmentpanel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3700866B-39CE-4D9C-5E8D-7A982FCC25AD}|Assembly-CSharp.csproj|solutionrelative:assets\\scenes\\mainscene\\equipmentpanel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3700866B-39CE-4D9C-5E8D-7A982FCC25AD}|Assembly-CSharp.csproj|C:\\toss\\Fantasy_Survival\\Fantasy_Survival\\assets\\scenes\\mainscene\\stage\\stageselectmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3700866B-39CE-4D9C-5E8D-7A982FCC25AD}|Assembly-CSharp.csproj|solutionrelative:assets\\scenes\\mainscene\\stage\\stageselectmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3700866B-39CE-4D9C-5E8D-7A982FCC25AD}|Assembly-CSharp.csproj|C:\\toss\\Fantasy_Survival\\Fantasy_Survival\\assets\\scenes\\mainscene\\stage\\stagedatamanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3700866B-39CE-4D9C-5E8D-7A982FCC25AD}|Assembly-CSharp.csproj|solutionrelative:assets\\scenes\\mainscene\\stage\\stagedatamanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3700866B-39CE-4D9C-5E8D-7A982FCC25AD}|Assembly-CSharp.csproj|C:\\toss\\Fantasy_Survival\\Fantasy_Survival\\assets\\scenes\\mainscene\\stage\\stagebuttoninfo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3700866B-39CE-4D9C-5E8D-7A982FCC25AD}|Assembly-CSharp.csproj|solutionrelative:assets\\scenes\\mainscene\\stage\\stagebuttoninfo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3700866B-39CE-4D9C-5E8D-7A982FCC25AD}|Assembly-CSharp.csproj|C:\\toss\\Fantasy_Survival\\Fantasy_Survival\\assets\\scenes\\battlemap\\damagepopup.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3700866B-39CE-4D9C-5E8D-7A982FCC25AD}|Assembly-CSharp.csproj|solutionrelative:assets\\scenes\\battlemap\\damagepopup.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3700866B-39CE-4D9C-5E8D-7A982FCC25AD}|Assembly-CSharp.csproj|C:\\toss\\Fantasy_Survival\\Fantasy_Survival\\assets\\scenes\\script\\prefkeys.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3700866B-39CE-4D9C-5E8D-7A982FCC25AD}|Assembly-CSharp.csproj|solutionrelative:assets\\scenes\\script\\prefkeys.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3700866B-39CE-4D9C-5E8D-7A982FCC25AD}|Assembly-CSharp.csproj|C:\\toss\\Fantasy_Survival\\Fantasy_Survival\\assets\\scenes\\script\\itemdatabase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3700866B-39CE-4D9C-5E8D-7A982FCC25AD}|Assembly-CSharp.csproj|solutionrelative:assets\\scenes\\script\\itemdatabase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3700866B-39CE-4D9C-5E8D-7A982FCC25AD}|Assembly-CSharp.csproj|C:\\toss\\Fantasy_Survival\\Fantasy_Survival\\assets\\scenes\\script\\itemdatamanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3700866B-39CE-4D9C-5E8D-7A982FCC25AD}|Assembly-CSharp.csproj|solutionrelative:assets\\scenes\\script\\itemdatamanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3700866B-39CE-4D9C-5E8D-7A982FCC25AD}|Assembly-CSharp.csproj|C:\\toss\\Fantasy_Survival\\Fantasy_Survival\\assets\\scenes\\script\\audiomanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3700866B-39CE-4D9C-5E8D-7A982FCC25AD}|Assembly-CSharp.csproj|solutionrelative:assets\\scenes\\script\\audiomanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3700866B-39CE-4D9C-5E8D-7A982FCC25AD}|Assembly-CSharp.csproj|C:\\toss\\Fantasy_Survival\\Fantasy_Survival\\assets\\scenes\\battlemap\\map\\roomsandmaze.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3700866B-39CE-4D9C-5E8D-7A982FCC25AD}|Assembly-CSharp.csproj|solutionrelative:assets\\scenes\\battlemap\\map\\roomsandmaze.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3700866B-39CE-4D9C-5E8D-7A982FCC25AD}|Assembly-CSharp.csproj|C:\\toss\\Fantasy_Survival\\Fantasy_Survival\\assets\\scenes\\charactercustomization_script\\spinecombineskins.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3700866B-39CE-4D9C-5E8D-7A982FCC25AD}|Assembly-CSharp.csproj|solutionrelative:assets\\scenes\\charactercustomization_script\\spinecombineskins.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3700866B-39CE-4D9C-5E8D-7A982FCC25AD}|Assembly-CSharp.csproj|C:\\toss\\Fantasy_Survival\\Fantasy_Survival\\assets\\scenes\\script\\playerprefsbool.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3700866B-39CE-4D9C-5E8D-7A982FCC25AD}|Assembly-CSharp.csproj|solutionrelative:assets\\scenes\\script\\playerprefsbool.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3700866B-39CE-4D9C-5E8D-7A982FCC25AD}|Assembly-CSharp.csproj|C:\\toss\\Fantasy_Survival\\Fantasy_Survival\\assets\\scenes\\script\\characterdata.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3700866B-39CE-4D9C-5E8D-7A982FCC25AD}|Assembly-CSharp.csproj|solutionrelative:assets\\scenes\\script\\characterdata.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3700866B-39CE-4D9C-5E8D-7A982FCC25AD}|Assembly-CSharp.csproj|C:\\toss\\Fantasy_Survival\\Fantasy_Survival\\assets\\scenes\\charactercustomization_script\\spineanimationpreview.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3700866B-39CE-4D9C-5E8D-7A982FCC25AD}|Assembly-CSharp.csproj|solutionrelative:assets\\scenes\\charactercustomization_script\\spineanimationpreview.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3700866B-39CE-4D9C-5E8D-7A982FCC25AD}|Assembly-CSharp.csproj|C:\\toss\\Fantasy_Survival\\Fantasy_Survival\\assets\\scenes\\charactercustomization_script\\simplespineskinassigner.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3700866B-39CE-4D9C-5E8D-7A982FCC25AD}|Assembly-CSharp.csproj|solutionrelative:assets\\scenes\\charactercustomization_script\\simplespineskinassigner.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3700866B-39CE-4D9C-5E8D-7A982FCC25AD}|Assembly-CSharp.csproj|C:\\toss\\Fantasy_Survival\\Fantasy_Survival\\assets\\scenes\\battlemap\\map\\roomsandmazemapgenerator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3700866B-39CE-4D9C-5E8D-7A982FCC25AD}|Assembly-CSharp.csproj|solutionrelative:assets\\scenes\\battlemap\\map\\roomsandmazemapgenerator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3700866B-39CE-4D9C-5E8D-7A982FCC25AD}|Assembly-CSharp.csproj|C:\\toss\\Fantasy_Survival\\Fantasy_Survival\\assets\\scenes\\battlemap\\camerafollow.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3700866B-39CE-4D9C-5E8D-7A982FCC25AD}|Assembly-CSharp.csproj|solutionrelative:assets\\scenes\\battlemap\\camerafollow.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3700866B-39CE-4D9C-5E8D-7A982FCC25AD}|Assembly-CSharp.csproj|C:\\toss\\Fantasy_Survival\\Fantasy_Survival\\assets\\scenes\\battlemap\\map\\cellularautomatamapgenerator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3700866B-39CE-4D9C-5E8D-7A982FCC25AD}|Assembly-CSharp.csproj|solutionrelative:assets\\scenes\\battlemap\\map\\cellularautomatamapgenerator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3700866B-39CE-4D9C-5E8D-7A982FCC25AD}|Assembly-CSharp.csproj|C:\\toss\\Fantasy_Survival\\Fantasy_Survival\\assets\\scenes\\createcharacter_script\\selectcharacter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3700866B-39CE-4D9C-5E8D-7A982FCC25AD}|Assembly-CSharp.csproj|solutionrelative:assets\\scenes\\createcharacter_script\\selectcharacter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3700866B-39CE-4D9C-5E8D-7A982FCC25AD}|Assembly-CSharp.csproj|C:\\toss\\Fantasy_Survival\\Fantasy_Survival\\assets\\scenes\\createcharacter_script\\buttoncontrol.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3700866B-39CE-4D9C-5E8D-7A982FCC25AD}|Assembly-CSharp.csproj|solutionrelative:assets\\scenes\\createcharacter_script\\buttoncontrol.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3700866B-39CE-4D9C-5E8D-7A982FCC25AD}|Assembly-CSharp.csproj|C:\\toss\\Fantasy_Survival\\Fantasy_Survival\\assets\\scenes\\loginscene\\sceneload_ls.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3700866B-39CE-4D9C-5E8D-7A982FCC25AD}|Assembly-CSharp.csproj|solutionrelative:assets\\scenes\\loginscene\\sceneload_ls.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3700866B-39CE-4D9C-5E8D-7A982FCC25AD}|Assembly-CSharp.csproj|C:\\toss\\Fantasy_Survival\\Fantasy_Survival\\assets\\scenes\\script\\sceneloader.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3700866B-39CE-4D9C-5E8D-7A982FCC25AD}|Assembly-CSharp.csproj|solutionrelative:assets\\scenes\\script\\sceneloader.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3700866B-39CE-4D9C-5E8D-7A982FCC25AD}|Assembly-CSharp.csproj|C:\\toss\\Fantasy_Survival\\Fantasy_Survival\\assets\\scenes\\script\\status.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3700866B-39CE-4D9C-5E8D-7A982FCC25AD}|Assembly-CSharp.csproj|solutionrelative:assets\\scenes\\script\\status.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3700866B-39CE-4D9C-5E8D-7A982FCC25AD}|Assembly-CSharp.csproj|C:\\toss\\Fantasy_Survival\\Fantasy_Survival\\assets\\scenes\\script\\statdatamanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3700866B-39CE-4D9C-5E8D-7A982FCC25AD}|Assembly-CSharp.csproj|solutionrelative:assets\\scenes\\script\\statdatamanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3700866B-39CE-4D9C-5E8D-7A982FCC25AD}|Assembly-CSharp.csproj|C:\\toss\\Fantasy_Survival\\Fantasy_Survival\\assets\\scenes\\script\\exptablegenerator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3700866B-39CE-4D9C-5E8D-7A982FCC25AD}|Assembly-CSharp.csproj|solutionrelative:assets\\scenes\\script\\exptablegenerator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3700866B-39CE-4D9C-5E8D-7A982FCC25AD}|Assembly-CSharp.csproj|C:\\toss\\Fantasy_Survival\\Fantasy_Survival\\assets\\scenes\\mainscene\\settingscontrol.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3700866B-39CE-4D9C-5E8D-7A982FCC25AD}|Assembly-CSharp.csproj|solutionrelative:assets\\scenes\\mainscene\\settingscontrol.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3700866B-39CE-4D9C-5E8D-7A982FCC25AD}|Assembly-CSharp.csproj|C:\\toss\\Fantasy_Survival\\Fantasy_Survival\\assets\\scenes\\mainscene\\settingsslider.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3700866B-39CE-4D9C-5E8D-7A982FCC25AD}|Assembly-CSharp.csproj|solutionrelative:assets\\scenes\\mainscene\\settingsslider.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3700866B-39CE-4D9C-5E8D-7A982FCC25AD}|Assembly-CSharp.csproj|C:\\toss\\Fantasy_Survival\\Fantasy_Survival\\assets\\scenes\\mainscene\\mainprefkeys.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3700866B-39CE-4D9C-5E8D-7A982FCC25AD}|Assembly-CSharp.csproj|solutionrelative:assets\\scenes\\mainscene\\mainprefkeys.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3700866B-39CE-4D9C-5E8D-7A982FCC25AD}|Assembly-CSharp.csproj|C:\\toss\\Fantasy_Survival\\Fantasy_Survival\\assets\\scenes\\mainscene\\onoffbutton.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3700866B-39CE-4D9C-5E8D-7A982FCC25AD}|Assembly-CSharp.csproj|solutionrelative:assets\\scenes\\mainscene\\onoffbutton.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3700866B-39CE-4D9C-5E8D-7A982FCC25AD}|Assembly-CSharp.csproj|C:\\toss\\Fantasy_Survival\\Fantasy_Survival\\assets\\scenes\\mainscene\\submenu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3700866B-39CE-4D9C-5E8D-7A982FCC25AD}|Assembly-CSharp.csproj|solutionrelative:assets\\scenes\\mainscene\\submenu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3700866B-39CE-4D9C-5E8D-7A982FCC25AD}|Assembly-CSharp.csproj|C:\\toss\\Fantasy_Survival\\Fantasy_Survival\\assets\\scenes\\mainscene\\pannelcontrol.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3700866B-39CE-4D9C-5E8D-7A982FCC25AD}|Assembly-CSharp.csproj|solutionrelative:assets\\scenes\\mainscene\\pannelcontrol.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\toss\\Fantasy_Survival\\Fantasy_Survival\\Assets\\Scenes\\Player\\PlayerController.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Assets\\Scenes\\Player\\PlayerController.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\toss\\Fantasy_Survival\\Fantasy_Survival\\Assets\\Scenes\\Enemy\\MonsterAnimator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Assets\\Scenes\\Enemy\\MonsterAnimator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{24C78653-CE14-4F7A-CBD0-F99E26627B23}|spine-csharp.csproj|C:\\toss\\Fantasy_Survival\\Fantasy_Survival\\assets\\spine\\runtime\\spine-csharp\\ikconstraint.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{24C78653-CE14-4F7A-CBD0-F99E26627B23}|spine-csharp.csproj|solutionrelative:assets\\spine\\runtime\\spine-csharp\\ikconstraint.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{24C78653-CE14-4F7A-CBD0-F99E26627B23}|spine-csharp.csproj|C:\\toss\\Fantasy_Survival\\Fantasy_Survival\\assets\\spine\\runtime\\spine-csharp\\mathutils.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{24C78653-CE14-4F7A-CBD0-F99E26627B23}|spine-csharp.csproj|solutionrelative:assets\\spine\\runtime\\spine-csharp\\mathutils.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{24C78653-CE14-4F7A-CBD0-F99E26627B23}|spine-csharp.csproj|C:\\toss\\Fantasy_Survival\\Fantasy_Survival\\assets\\spine\\runtime\\spine-csharp\\physicsconstraintdata.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{24C78653-CE14-4F7A-CBD0-F99E26627B23}|spine-csharp.csproj|solutionrelative:assets\\spine\\runtime\\spine-csharp\\physicsconstraintdata.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\toss\\Fantasy_Survival\\Fantasy_Survival\\Assets\\Scenes\\Enemy\\MonsterSpawner.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Assets\\Scenes\\Enemy\\MonsterSpawner.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\toss\\Fantasy_Survival\\Fantasy_Survival\\Assets\\Scenes\\Script\\Health.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Assets\\Scenes\\Script\\Health.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\toss\\Fantasy_Survival\\Fantasy_Survival\\Assets\\Scenes\\Enemy\\MonsterAI.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Assets\\Scenes\\Enemy\\MonsterAI.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\toss\\Fantasy_Survival\\Fantasy_Survival\\Assets\\Scenes\\Player\\Joystick.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Assets\\Scenes\\Player\\Joystick.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\toss\\Fantasy_Survival\\Fantasy_Survival\\Assets\\Scenes\\Player\\Camera.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Assets\\Scenes\\Player\\Camera.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\\uAE40\uB450\uD604\\Desktop\\\uAE40\uB450\uD604\\2025-1\uD559\uAE30\\\uCEF4\uD4E8\uD130\uB124\uD2B8\uC6CC\uD06C\\\uC18C\uCF13 \uD504\uB85C\uADF8\uB798\uBC0D \uACFC\uC81C\\homework.c||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\toss\\Fantasy_Survival\\Fantasy_Survival\\Assets\\Scenes\\BattleMap\\ObstacleSpawner.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Assets\\Scenes\\BattleMap\\ObstacleSpawner.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\toss\\Fantasy_Survival\\Fantasy_Survival\\Assets\\Scenes\\BattleMap\\Map\\Chapter3\\LavaDamage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Assets\\Scenes\\BattleMap\\Map\\Chapter3\\LavaDamage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 8,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 63,
+              "Title": "Camera.cs",
+              "DocumentMoniker": "C:\\toss\\Fantasy_Survival\\Fantasy_Survival\\Assets\\Scenes\\Player\\Camera.cs",
+              "RelativeDocumentMoniker": "Assets\\Scenes\\Player\\Camera.cs",
+              "ToolTip": "C:\\toss\\Fantasy_Survival\\Fantasy_Survival\\Assets\\Scenes\\Player\\Camera.cs",
+              "RelativeToolTip": "Assets\\Scenes\\Player\\Camera.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAUwBMAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-28T14:06:50.103Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "GameManager.cs",
+              "DocumentMoniker": "C:\\toss\\Fantasy_Survival\\Fantasy_Survival\\Assets\\Scenes\\BattleMap\\GameManager.cs",
+              "RelativeDocumentMoniker": "Assets\\Scenes\\BattleMap\\GameManager.cs",
+              "ToolTip": "C:\\toss\\Fantasy_Survival\\Fantasy_Survival\\Assets\\Scenes\\BattleMap\\GameManager.cs",
+              "RelativeToolTip": "Assets\\Scenes\\BattleMap\\GameManager.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-04T04:21:04.08Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "LoginManager.cs",
+              "DocumentMoniker": "C:\\toss\\Fantasy_Survival\\Fantasy_Survival\\Assets\\Scenes\\LoginScene\\LoginManager.cs",
+              "RelativeDocumentMoniker": "Assets\\Scenes\\LoginScene\\LoginManager.cs",
+              "ToolTip": "C:\\toss\\Fantasy_Survival\\Fantasy_Survival\\Assets\\Scenes\\LoginScene\\LoginManager.cs",
+              "RelativeToolTip": "Assets\\Scenes\\LoginScene\\LoginManager.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAEQAAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-03T06:21:28.735Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "EnemyHealthBar.cs",
+              "DocumentMoniker": "C:\\toss\\Fantasy_Survival\\Fantasy_Survival\\Assets\\Scenes\\BattleMap\\EnemyHealthBar.cs",
+              "RelativeDocumentMoniker": "Assets\\Scenes\\BattleMap\\EnemyHealthBar.cs",
+              "ToolTip": "C:\\toss\\Fantasy_Survival\\Fantasy_Survival\\Assets\\Scenes\\BattleMap\\EnemyHealthBar.cs",
+              "RelativeToolTip": "Assets\\Scenes\\BattleMap\\EnemyHealthBar.cs",
+              "ViewState": "AgIAAFYAAAAAAAAAAAAgwEsAAAA8AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-04T07:47:27.245Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "MonsterSpawner.cs",
+              "DocumentMoniker": "C:\\toss\\Fantasy_Survival\\Fantasy_Survival\\Assets\\Scenes\\BattleMap\\MonsterSpawner.cs",
+              "RelativeDocumentMoniker": "Assets\\Scenes\\BattleMap\\MonsterSpawner.cs",
+              "ToolTip": "C:\\toss\\Fantasy_Survival\\Fantasy_Survival\\Assets\\Scenes\\BattleMap\\MonsterSpawner.cs",
+              "RelativeToolTip": "Assets\\Scenes\\BattleMap\\MonsterSpawner.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAQwB0AAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-03T01:41:23.746Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Monster.cs",
+              "DocumentMoniker": "C:\\toss\\Fantasy_Survival\\Fantasy_Survival\\Assets\\Scenes\\BattleMap\\Monster.cs",
+              "RelativeDocumentMoniker": "Assets\\Scenes\\BattleMap\\Monster.cs",
+              "ToolTip": "C:\\toss\\Fantasy_Survival\\Fantasy_Survival\\Assets\\Scenes\\BattleMap\\Monster.cs",
+              "RelativeToolTip": "Assets\\Scenes\\BattleMap\\Monster.cs",
+              "ViewState": "AgIAAHgAAAAAAAAAAAAIwI4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-08T07:52:05.752Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 64,
+              "Title": "homework.c",
+              "DocumentMoniker": "C:\\Users\\\uAE40\uB450\uD604\\Desktop\\\uAE40\uB450\uD604\\2025-1\uD559\uAE30\\\uCEF4\uD4E8\uD130\uB124\uD2B8\uC6CC\uD06C\\\uC18C\uCF13 \uD504\uB85C\uADF8\uB798\uBC0D \uACFC\uC81C\\homework.c",
+              "RelativeDocumentMoniker": "..\\..\\..\\Users\\\uAE40\uB450\uD604\\Desktop\\\uAE40\uB450\uD604\\2025-1\uD559\uAE30\\\uCEF4\uD4E8\uD130\uB124\uD2B8\uC6CC\uD06C\\\uC18C\uCF13 \uD504\uB85C\uADF8\uB798\uBC0D \uACFC\uC81C\\homework.c",
+              "ToolTip": "C:\\Users\\\uAE40\uB450\uD604\\Desktop\\\uAE40\uB450\uD604\\2025-1\uD559\uAE30\\\uCEF4\uD4E8\uD130\uB124\uD2B8\uC6CC\uD06C\\\uC18C\uCF13 \uD504\uB85C\uADF8\uB798\uBC0D \uACFC\uC81C\\homework.c",
+              "RelativeToolTip": "..\\..\\..\\Users\\\uAE40\uB450\uD604\\Desktop\\\uAE40\uB450\uD604\\2025-1\uD559\uAE30\\\uCEF4\uD4E8\uD130\uB124\uD2B8\uC6CC\uD06C\\\uC18C\uCF13 \uD504\uB85C\uADF8\uB798\uBC0D \uACFC\uC81C\\homework.c",
+              "ViewState": "AgIAAGwAAAAAAAAAAAAAAHsAAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000423|",
+              "WhenOpened": "2025-11-04T08:07:55.994Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 59,
+              "Title": "MonsterSpawner.cs",
+              "DocumentMoniker": "C:\\toss\\Fantasy_Survival\\Fantasy_Survival\\Assets\\Scenes\\Enemy\\MonsterSpawner.cs",
+              "RelativeDocumentMoniker": "Assets\\Scenes\\Enemy\\MonsterSpawner.cs",
+              "ToolTip": "C:\\toss\\Fantasy_Survival\\Fantasy_Survival\\Assets\\Scenes\\Enemy\\MonsterSpawner.cs",
+              "RelativeToolTip": "Assets\\Scenes\\Enemy\\MonsterSpawner.cs",
+              "ViewState": "AgIAABcAAAAAAAAAAAAAwCwAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-31T05:01:57.333Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "CellularAutomata.cs",
+              "DocumentMoniker": "C:\\toss\\Fantasy_Survival\\Fantasy_Survival\\Assets\\Scenes\\BattleMap\\Map\\CellularAutomata.cs",
+              "RelativeDocumentMoniker": "Assets\\Scenes\\BattleMap\\Map\\CellularAutomata.cs",
+              "ToolTip": "C:\\toss\\Fantasy_Survival\\Fantasy_Survival\\Assets\\Scenes\\BattleMap\\Map\\CellularAutomata.cs",
+              "RelativeToolTip": "Assets\\Scenes\\BattleMap\\Map\\CellularAutomata.cs",
+              "ViewState": "AgIAABcAAAAAAAAAAAAAwC0AAAAyAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-11T06:23:50.06Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 62,
+              "Title": "Joystick.cs",
+              "DocumentMoniker": "C:\\toss\\Fantasy_Survival\\Fantasy_Survival\\Assets\\Scenes\\Player\\Joystick.cs",
+              "RelativeDocumentMoniker": "Assets\\Scenes\\Player\\Joystick.cs",
+              "ToolTip": "C:\\toss\\Fantasy_Survival\\Fantasy_Survival\\Assets\\Scenes\\Player\\Joystick.cs",
+              "RelativeToolTip": "Assets\\Scenes\\Player\\Joystick.cs",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAYwBoAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-29T05:48:15.168Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 65,
+              "Title": "ObstacleSpawner.cs",
+              "DocumentMoniker": "C:\\toss\\Fantasy_Survival\\Fantasy_Survival\\Assets\\Scenes\\BattleMap\\ObstacleSpawner.cs",
+              "RelativeDocumentMoniker": "Assets\\Scenes\\BattleMap\\ObstacleSpawner.cs",
+              "ToolTip": "C:\\toss\\Fantasy_Survival\\Fantasy_Survival\\Assets\\Scenes\\BattleMap\\ObstacleSpawner.cs",
+              "RelativeToolTip": "Assets\\Scenes\\BattleMap\\ObstacleSpawner.cs",
+              "ViewState": "AgIAABkAAAAAAAAAAAAQwCwAAABSAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-04T13:15:34.059Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 66,
+              "Title": "LavaDamage.cs",
+              "DocumentMoniker": "C:\\toss\\Fantasy_Survival\\Fantasy_Survival\\Assets\\Scenes\\BattleMap\\Map\\Chapter3\\LavaDamage.cs",
+              "RelativeDocumentMoniker": "Assets\\Scenes\\BattleMap\\Map\\Chapter3\\LavaDamage.cs",
+              "ToolTip": "C:\\toss\\Fantasy_Survival\\Fantasy_Survival\\Assets\\Scenes\\BattleMap\\Map\\Chapter3\\LavaDamage.cs",
+              "RelativeToolTip": "Assets\\Scenes\\BattleMap\\Map\\Chapter3\\LavaDamage.cs",
+              "ViewState": "AgIAABwAAAAAAAAAAAAQwAwAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-10T11:16:48.249Z"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{cce594b6-0c39-4442-ba28-10c64ac7e89f}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 55,
+              "Title": "MonsterAnimator.cs",
+              "DocumentMoniker": "C:\\toss\\Fantasy_Survival\\Fantasy_Survival\\Assets\\Scenes\\Enemy\\MonsterAnimator.cs",
+              "RelativeDocumentMoniker": "Assets\\Scenes\\Enemy\\MonsterAnimator.cs",
+              "ToolTip": "C:\\toss\\Fantasy_Survival\\Fantasy_Survival\\Assets\\Scenes\\Enemy\\MonsterAnimator.cs",
+              "RelativeToolTip": "Assets\\Scenes\\Enemy\\MonsterAnimator.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-30T13:43:12.687Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 60,
+              "Title": "Health.cs",
+              "DocumentMoniker": "C:\\toss\\Fantasy_Survival\\Fantasy_Survival\\Assets\\Scenes\\Script\\Health.cs",
+              "RelativeDocumentMoniker": "Assets\\Scenes\\Script\\Health.cs",
+              "ToolTip": "C:\\toss\\Fantasy_Survival\\Fantasy_Survival\\Assets\\Scenes\\Script\\Health.cs",
+              "RelativeToolTip": "Assets\\Scenes\\Script\\Health.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAAwAsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-29T07:44:25.434Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 61,
+              "Title": "MonsterAI.cs",
+              "DocumentMoniker": "C:\\toss\\Fantasy_Survival\\Fantasy_Survival\\Assets\\Scenes\\Enemy\\MonsterAI.cs",
+              "RelativeDocumentMoniker": "Assets\\Scenes\\Enemy\\MonsterAI.cs",
+              "ToolTip": "C:\\toss\\Fantasy_Survival\\Fantasy_Survival\\Assets\\Scenes\\Enemy\\MonsterAI.cs",
+              "RelativeToolTip": "Assets\\Scenes\\Enemy\\MonsterAI.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-30T07:42:32.645Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "PlayerAttack.cs",
+              "DocumentMoniker": "C:\\toss\\Fantasy_Survival\\Fantasy_Survival\\Assets\\Scenes\\BattleMap\\PlayerAttack.cs",
+              "RelativeDocumentMoniker": "Assets\\Scenes\\BattleMap\\PlayerAttack.cs",
+              "ToolTip": "C:\\toss\\Fantasy_Survival\\Fantasy_Survival\\Assets\\Scenes\\BattleMap\\PlayerAttack.cs",
+              "RelativeToolTip": "Assets\\Scenes\\BattleMap\\PlayerAttack.cs",
+              "ViewState": "AgIAAEoAAAAAAAAAAAAgwFcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-03T01:41:39.6Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 54,
+              "Title": "PlayerController.cs",
+              "DocumentMoniker": "C:\\toss\\Fantasy_Survival\\Fantasy_Survival\\Assets\\Scenes\\Player\\PlayerController.cs",
+              "RelativeDocumentMoniker": "Assets\\Scenes\\Player\\PlayerController.cs",
+              "ToolTip": "C:\\toss\\Fantasy_Survival\\Fantasy_Survival\\Assets\\Scenes\\Player\\PlayerController.cs",
+              "RelativeToolTip": "Assets\\Scenes\\Player\\PlayerController.cs",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-28T14:05:58.526Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "LavaDamage.cs",
+              "DocumentMoniker": "C:\\toss\\Fantasy_Survival\\Fantasy_Survival\\Assets\\Scenes\\BattleMap\\Map\\Chapter4\\LavaDamage.cs",
+              "RelativeDocumentMoniker": "Assets\\Scenes\\BattleMap\\Map\\Chapter4\\LavaDamage.cs",
+              "ToolTip": "C:\\toss\\Fantasy_Survival\\Fantasy_Survival\\Assets\\Scenes\\BattleMap\\Map\\Chapter4\\LavaDamage.cs",
+              "RelativeToolTip": "Assets\\Scenes\\BattleMap\\Map\\Chapter4\\LavaDamage.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAoAAAA8AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-05T07:00:25.982Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "BoundaryTreeSpawner.cs",
+              "DocumentMoniker": "C:\\toss\\Fantasy_Survival\\Fantasy_Survival\\Assets\\Scenes\\BattleMap\\BoundaryTreeSpawner.cs",
+              "RelativeDocumentMoniker": "Assets\\Scenes\\BattleMap\\BoundaryTreeSpawner.cs",
+              "ToolTip": "C:\\toss\\Fantasy_Survival\\Fantasy_Survival\\Assets\\Scenes\\BattleMap\\BoundaryTreeSpawner.cs",
+              "RelativeToolTip": "Assets\\Scenes\\BattleMap\\BoundaryTreeSpawner.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-04T14:19:38.856Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "PlayerMovement.cs",
+              "DocumentMoniker": "C:\\toss\\Fantasy_Survival\\Fantasy_Survival\\Assets\\Scenes\\BattleMap\\PlayerMovement.cs",
+              "RelativeDocumentMoniker": "Assets\\Scenes\\BattleMap\\PlayerMovement.cs",
+              "ToolTip": "C:\\toss\\Fantasy_Survival\\Fantasy_Survival\\Assets\\Scenes\\BattleMap\\PlayerMovement.cs",
+              "RelativeToolTip": "Assets\\Scenes\\BattleMap\\PlayerMovement.cs",
+              "ViewState": "AgIAAJIAAAAAAAAAAAAswKEAAAA2AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-03T01:42:00.542Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "PlayerStatManager.cs",
+              "DocumentMoniker": "C:\\toss\\Fantasy_Survival\\Fantasy_Survival\\Assets\\Scenes\\BattleMap\\PlayerStatManager.cs",
+              "RelativeDocumentMoniker": "Assets\\Scenes\\BattleMap\\PlayerStatManager.cs",
+              "ToolTip": "C:\\toss\\Fantasy_Survival\\Fantasy_Survival\\Assets\\Scenes\\BattleMap\\PlayerStatManager.cs",
+              "RelativeToolTip": "Assets\\Scenes\\BattleMap\\PlayerStatManager.cs",
+              "ViewState": "AgIAAFIAAAAAAAAAAAAcwGQAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-03T01:42:12.335Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "PanelManager.cs",
+              "DocumentMoniker": "C:\\toss\\Fantasy_Survival\\Fantasy_Survival\\Assets\\Scenes\\BattleMap\\PanelManager.cs",
+              "RelativeDocumentMoniker": "Assets\\Scenes\\BattleMap\\PanelManager.cs",
+              "ToolTip": "C:\\toss\\Fantasy_Survival\\Fantasy_Survival\\Assets\\Scenes\\BattleMap\\PanelManager.cs",
+              "RelativeToolTip": "Assets\\Scenes\\BattleMap\\PanelManager.cs",
+              "ViewState": "AgIAAHcAAAAAAAAAAAAswJIAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-04T07:47:20.585Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "ArrowProjectile.cs",
+              "DocumentMoniker": "C:\\toss\\Fantasy_Survival\\Fantasy_Survival\\Assets\\Scenes\\BattleMap\\ArrowProjectile.cs",
+              "RelativeDocumentMoniker": "Assets\\Scenes\\BattleMap\\ArrowProjectile.cs",
+              "ToolTip": "C:\\toss\\Fantasy_Survival\\Fantasy_Survival\\Assets\\Scenes\\BattleMap\\ArrowProjectile.cs",
+              "RelativeToolTip": "Assets\\Scenes\\BattleMap\\ArrowProjectile.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAAwBoAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-13T09:48:46.292Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "Cheat.cs",
+              "DocumentMoniker": "C:\\toss\\Fantasy_Survival\\Fantasy_Survival\\Assets\\Scenes\\MainScene\\Cheat.cs",
+              "RelativeDocumentMoniker": "Assets\\Scenes\\MainScene\\Cheat.cs",
+              "ToolTip": "C:\\toss\\Fantasy_Survival\\Fantasy_Survival\\Assets\\Scenes\\MainScene\\Cheat.cs",
+              "RelativeToolTip": "Assets\\Scenes\\MainScene\\Cheat.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAQwBoAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-05T03:04:58.659Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "ControlText.cs",
+              "DocumentMoniker": "C:\\toss\\Fantasy_Survival\\Fantasy_Survival\\Assets\\Scenes\\MainScene\\ControlText.cs",
+              "RelativeDocumentMoniker": "Assets\\Scenes\\MainScene\\ControlText.cs",
+              "ToolTip": "C:\\toss\\Fantasy_Survival\\Fantasy_Survival\\Assets\\Scenes\\MainScene\\ControlText.cs",
+              "RelativeToolTip": "Assets\\Scenes\\MainScene\\ControlText.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAQwC0AAAA7AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-27T06:23:19.961Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "DeleteAccount.cs",
+              "DocumentMoniker": "C:\\toss\\Fantasy_Survival\\Fantasy_Survival\\Assets\\Scenes\\MainScene\\DeleteAccount.cs",
+              "RelativeDocumentMoniker": "Assets\\Scenes\\MainScene\\DeleteAccount.cs",
+              "ToolTip": "C:\\toss\\Fantasy_Survival\\Fantasy_Survival\\Assets\\Scenes\\MainScene\\DeleteAccount.cs",
+              "RelativeToolTip": "Assets\\Scenes\\MainScene\\DeleteAccount.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-05T04:56:11.731Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "MonsterStatManager.cs",
+              "DocumentMoniker": "C:\\toss\\Fantasy_Survival\\Fantasy_Survival\\Assets\\Scenes\\BattleMap\\MonsterStatManager.cs",
+              "RelativeDocumentMoniker": "Assets\\Scenes\\BattleMap\\MonsterStatManager.cs",
+              "ToolTip": "C:\\toss\\Fantasy_Survival\\Fantasy_Survival\\Assets\\Scenes\\BattleMap\\MonsterStatManager.cs",
+              "RelativeToolTip": "Assets\\Scenes\\BattleMap\\MonsterStatManager.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-08T06:35:37.438Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Joystick.cs",
+              "DocumentMoniker": "C:\\toss\\Fantasy_Survival\\Fantasy_Survival\\Assets\\Scenes\\BattleMap\\Joystick.cs",
+              "RelativeDocumentMoniker": "Assets\\Scenes\\BattleMap\\Joystick.cs",
+              "ToolTip": "C:\\toss\\Fantasy_Survival\\Fantasy_Survival\\Assets\\Scenes\\BattleMap\\Joystick.cs",
+              "RelativeToolTip": "Assets\\Scenes\\BattleMap\\Joystick.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAEUAAAA3AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-03T01:40:22.189Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "InventoryManager.cs",
+              "DocumentMoniker": "C:\\toss\\Fantasy_Survival\\Fantasy_Survival\\Assets\\Scenes\\Script\\InventoryManager.cs",
+              "RelativeDocumentMoniker": "Assets\\Scenes\\Script\\InventoryManager.cs",
+              "ToolTip": "C:\\toss\\Fantasy_Survival\\Fantasy_Survival\\Assets\\Scenes\\Script\\InventoryManager.cs",
+              "RelativeToolTip": "Assets\\Scenes\\Script\\InventoryManager.cs",
+              "ViewState": "AgIAABkAAAAAAAAAAAAkwCsAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-31T06:04:49.497Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "EquipmentTab.cs",
+              "DocumentMoniker": "C:\\toss\\Fantasy_Survival\\Fantasy_Survival\\Assets\\Scenes\\MainScene\\EquipmentTab.cs",
+              "RelativeDocumentMoniker": "Assets\\Scenes\\MainScene\\EquipmentTab.cs",
+              "ToolTip": "C:\\toss\\Fantasy_Survival\\Fantasy_Survival\\Assets\\Scenes\\MainScene\\EquipmentTab.cs",
+              "RelativeToolTip": "Assets\\Scenes\\MainScene\\EquipmentTab.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-08T07:11:14.214Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "ItemSlot.cs",
+              "DocumentMoniker": "C:\\toss\\Fantasy_Survival\\Fantasy_Survival\\Assets\\Scenes\\MainScene\\ItemSlot.cs",
+              "RelativeDocumentMoniker": "Assets\\Scenes\\MainScene\\ItemSlot.cs",
+              "ToolTip": "C:\\toss\\Fantasy_Survival\\Fantasy_Survival\\Assets\\Scenes\\MainScene\\ItemSlot.cs",
+              "RelativeToolTip": "Assets\\Scenes\\MainScene\\ItemSlot.cs",
+              "ViewState": "AgIAABsAAAAAAAAAAAAYwDAAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-05T08:34:55.263Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "ItemDetailPanel.cs",
+              "DocumentMoniker": "C:\\toss\\Fantasy_Survival\\Fantasy_Survival\\Assets\\Scenes\\MainScene\\ItemDetailPanel.cs",
+              "RelativeDocumentMoniker": "Assets\\Scenes\\MainScene\\ItemDetailPanel.cs",
+              "ToolTip": "C:\\toss\\Fantasy_Survival\\Fantasy_Survival\\Assets\\Scenes\\MainScene\\ItemDetailPanel.cs",
+              "RelativeToolTip": "Assets\\Scenes\\MainScene\\ItemDetailPanel.cs",
+              "ViewState": "AgIAAB0AAAAAAAAAAAAAwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-05T08:34:57.277Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "InventoryUI.cs",
+              "DocumentMoniker": "C:\\toss\\Fantasy_Survival\\Fantasy_Survival\\Assets\\Scenes\\MainScene\\InventoryUI.cs",
+              "RelativeDocumentMoniker": "Assets\\Scenes\\MainScene\\InventoryUI.cs",
+              "ToolTip": "C:\\toss\\Fantasy_Survival\\Fantasy_Survival\\Assets\\Scenes\\MainScene\\InventoryUI.cs",
+              "RelativeToolTip": "Assets\\Scenes\\MainScene\\InventoryUI.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAAA8AAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-08T07:11:14.824Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "EquipmentPanel.cs",
+              "DocumentMoniker": "C:\\toss\\Fantasy_Survival\\Fantasy_Survival\\Assets\\Scenes\\MainScene\\EquipmentPanel.cs",
+              "RelativeDocumentMoniker": "Assets\\Scenes\\MainScene\\EquipmentPanel.cs",
+              "ToolTip": "C:\\toss\\Fantasy_Survival\\Fantasy_Survival\\Assets\\Scenes\\MainScene\\EquipmentPanel.cs",
+              "RelativeToolTip": "Assets\\Scenes\\MainScene\\EquipmentPanel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-05T04:56:11.186Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "StageSelectManager.cs",
+              "DocumentMoniker": "C:\\toss\\Fantasy_Survival\\Fantasy_Survival\\Assets\\Scenes\\MainScene\\Stage\\StageSelectManager.cs",
+              "RelativeDocumentMoniker": "Assets\\Scenes\\MainScene\\Stage\\StageSelectManager.cs",
+              "ToolTip": "C:\\toss\\Fantasy_Survival\\Fantasy_Survival\\Assets\\Scenes\\MainScene\\Stage\\StageSelectManager.cs",
+              "RelativeToolTip": "Assets\\Scenes\\MainScene\\Stage\\StageSelectManager.cs",
+              "ViewState": "AgIAAD8AAAAAAAAAAAAiwHUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-05T05:50:51.251Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "StageDataManager.cs",
+              "DocumentMoniker": "C:\\toss\\Fantasy_Survival\\Fantasy_Survival\\Assets\\Scenes\\MainScene\\Stage\\StageDataManager.cs",
+              "RelativeDocumentMoniker": "Assets\\Scenes\\MainScene\\Stage\\StageDataManager.cs",
+              "ToolTip": "C:\\toss\\Fantasy_Survival\\Fantasy_Survival\\Assets\\Scenes\\MainScene\\Stage\\StageDataManager.cs",
+              "RelativeToolTip": "Assets\\Scenes\\MainScene\\Stage\\StageDataManager.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAABAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-08T07:29:19.496Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "DamagePopup.cs",
+              "DocumentMoniker": "C:\\toss\\Fantasy_Survival\\Fantasy_Survival\\Assets\\Scenes\\BattleMap\\DamagePopup.cs",
+              "RelativeDocumentMoniker": "Assets\\Scenes\\BattleMap\\DamagePopup.cs",
+              "ToolTip": "C:\\toss\\Fantasy_Survival\\Fantasy_Survival\\Assets\\Scenes\\BattleMap\\DamagePopup.cs",
+              "RelativeToolTip": "Assets\\Scenes\\BattleMap\\DamagePopup.cs",
+              "ViewState": "AgIAABMAAAAAAAAAAAAQwBcAAAA0AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-03T01:41:21.918Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "StageButtonInfo.cs",
+              "DocumentMoniker": "C:\\toss\\Fantasy_Survival\\Fantasy_Survival\\Assets\\Scenes\\MainScene\\Stage\\StageButtonInfo.cs",
+              "RelativeDocumentMoniker": "Assets\\Scenes\\MainScene\\Stage\\StageButtonInfo.cs",
+              "ToolTip": "C:\\toss\\Fantasy_Survival\\Fantasy_Survival\\Assets\\Scenes\\MainScene\\Stage\\StageButtonInfo.cs",
+              "RelativeToolTip": "Assets\\Scenes\\MainScene\\Stage\\StageButtonInfo.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADEAAAAzAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-08T07:32:47.286Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "PrefKeys.cs",
+              "DocumentMoniker": "C:\\toss\\Fantasy_Survival\\Fantasy_Survival\\Assets\\Scenes\\Script\\PrefKeys.cs",
+              "RelativeDocumentMoniker": "Assets\\Scenes\\Script\\PrefKeys.cs",
+              "ToolTip": "C:\\toss\\Fantasy_Survival\\Fantasy_Survival\\Assets\\Scenes\\Script\\PrefKeys.cs",
+              "RelativeToolTip": "Assets\\Scenes\\Script\\PrefKeys.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-29T04:05:55.374Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "ItemDataManager.cs",
+              "DocumentMoniker": "C:\\toss\\Fantasy_Survival\\Fantasy_Survival\\Assets\\Scenes\\Script\\ItemDataManager.cs",
+              "RelativeDocumentMoniker": "Assets\\Scenes\\Script\\ItemDataManager.cs",
+              "ToolTip": "C:\\toss\\Fantasy_Survival\\Fantasy_Survival\\Assets\\Scenes\\Script\\ItemDataManager.cs",
+              "RelativeToolTip": "Assets\\Scenes\\Script\\ItemDataManager.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-29T04:05:56.82Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "ItemDatabase.cs",
+              "DocumentMoniker": "C:\\toss\\Fantasy_Survival\\Fantasy_Survival\\Assets\\Scenes\\Script\\ItemDatabase.cs",
+              "RelativeDocumentMoniker": "Assets\\Scenes\\Script\\ItemDatabase.cs",
+              "ToolTip": "C:\\toss\\Fantasy_Survival\\Fantasy_Survival\\Assets\\Scenes\\Script\\ItemDatabase.cs",
+              "RelativeToolTip": "Assets\\Scenes\\Script\\ItemDatabase.cs",
+              "ViewState": "AgIAAKgAAAAAAAAAAAAuwMAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-27T06:31:33.378Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "PlayerPrefsBool.cs",
+              "DocumentMoniker": "C:\\toss\\Fantasy_Survival\\Fantasy_Survival\\Assets\\Scenes\\Script\\PlayerPrefsBool.cs",
+              "RelativeDocumentMoniker": "Assets\\Scenes\\Script\\PlayerPrefsBool.cs",
+              "ToolTip": "C:\\toss\\Fantasy_Survival\\Fantasy_Survival\\Assets\\Scenes\\Script\\PlayerPrefsBool.cs",
+              "RelativeToolTip": "Assets\\Scenes\\Script\\PlayerPrefsBool.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-28T14:06:09.558Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "RoomsAndMaze.cs",
+              "DocumentMoniker": "C:\\toss\\Fantasy_Survival\\Fantasy_Survival\\Assets\\Scenes\\BattleMap\\Map\\RoomsAndMaze.cs",
+              "RelativeDocumentMoniker": "Assets\\Scenes\\BattleMap\\Map\\RoomsAndMaze.cs",
+              "ToolTip": "C:\\toss\\Fantasy_Survival\\Fantasy_Survival\\Assets\\Scenes\\BattleMap\\Map\\RoomsAndMaze.cs",
+              "RelativeToolTip": "Assets\\Scenes\\BattleMap\\Map\\RoomsAndMaze.cs",
+              "ViewState": "AgIAAMMAAAAAAAAAAAAIwMAAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-11T06:23:52.137Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "AudioManager.cs",
+              "DocumentMoniker": "C:\\toss\\Fantasy_Survival\\Fantasy_Survival\\Assets\\Scenes\\Script\\AudioManager.cs",
+              "RelativeDocumentMoniker": "Assets\\Scenes\\Script\\AudioManager.cs",
+              "ToolTip": "C:\\toss\\Fantasy_Survival\\Fantasy_Survival\\Assets\\Scenes\\Script\\AudioManager.cs",
+              "RelativeToolTip": "Assets\\Scenes\\Script\\AudioManager.cs",
+              "ViewState": "AgIAABgAAAAAAAAAAAAYwBMAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-13T15:07:32.563Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "CharacterData.cs",
+              "DocumentMoniker": "C:\\toss\\Fantasy_Survival\\Fantasy_Survival\\Assets\\Scenes\\Script\\CharacterData.cs",
+              "RelativeDocumentMoniker": "Assets\\Scenes\\Script\\CharacterData.cs",
+              "ToolTip": "C:\\toss\\Fantasy_Survival\\Fantasy_Survival\\Assets\\Scenes\\Script\\CharacterData.cs",
+              "RelativeToolTip": "Assets\\Scenes\\Script\\CharacterData.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-27T06:16:21.358Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "SpineCombineSkins.cs",
+              "DocumentMoniker": "C:\\toss\\Fantasy_Survival\\Fantasy_Survival\\Assets\\Scenes\\CharacterCustomization_Script\\SpineCombineSkins.cs",
+              "RelativeDocumentMoniker": "Assets\\Scenes\\CharacterCustomization_Script\\SpineCombineSkins.cs",
+              "ToolTip": "C:\\toss\\Fantasy_Survival\\Fantasy_Survival\\Assets\\Scenes\\CharacterCustomization_Script\\SpineCombineSkins.cs",
+              "RelativeToolTip": "Assets\\Scenes\\CharacterCustomization_Script\\SpineCombineSkins.cs",
+              "ViewState": "AgIAAEcAAAAAAAAAAAAswFYAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-12T04:14:39.79Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "SpineAnimationPreview.cs",
+              "DocumentMoniker": "C:\\toss\\Fantasy_Survival\\Fantasy_Survival\\Assets\\Scenes\\CharacterCustomization_Script\\SpineAnimationPreview.cs",
+              "RelativeDocumentMoniker": "Assets\\Scenes\\CharacterCustomization_Script\\SpineAnimationPreview.cs",
+              "ToolTip": "C:\\toss\\Fantasy_Survival\\Fantasy_Survival\\Assets\\Scenes\\CharacterCustomization_Script\\SpineAnimationPreview.cs",
+              "RelativeToolTip": "Assets\\Scenes\\CharacterCustomization_Script\\SpineAnimationPreview.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-29T06:34:53.131Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "SimpleSpineSkinAssigner.cs",
+              "DocumentMoniker": "C:\\toss\\Fantasy_Survival\\Fantasy_Survival\\Assets\\Scenes\\CharacterCustomization_Script\\SimpleSpineSkinAssigner.cs",
+              "RelativeDocumentMoniker": "Assets\\Scenes\\CharacterCustomization_Script\\SimpleSpineSkinAssigner.cs",
+              "ToolTip": "C:\\toss\\Fantasy_Survival\\Fantasy_Survival\\Assets\\Scenes\\CharacterCustomization_Script\\SimpleSpineSkinAssigner.cs",
+              "RelativeToolTip": "Assets\\Scenes\\CharacterCustomization_Script\\SimpleSpineSkinAssigner.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-12T04:12:41.501Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "RoomsAndMazeMapGenerator.cs",
+              "DocumentMoniker": "C:\\toss\\Fantasy_Survival\\Fantasy_Survival\\Assets\\Scenes\\BattleMap\\Map\\RoomsAndMazeMapGenerator.cs",
+              "RelativeDocumentMoniker": "Assets\\Scenes\\BattleMap\\Map\\RoomsAndMazeMapGenerator.cs",
+              "ToolTip": "C:\\toss\\Fantasy_Survival\\Fantasy_Survival\\Assets\\Scenes\\BattleMap\\Map\\RoomsAndMazeMapGenerator.cs",
+              "RelativeToolTip": "Assets\\Scenes\\BattleMap\\Map\\RoomsAndMazeMapGenerator.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-13T09:48:45.764Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 39,
+              "Title": "CameraFollow.cs",
+              "DocumentMoniker": "C:\\toss\\Fantasy_Survival\\Fantasy_Survival\\Assets\\Scenes\\BattleMap\\CameraFollow.cs",
+              "RelativeDocumentMoniker": "Assets\\Scenes\\BattleMap\\CameraFollow.cs",
+              "ToolTip": "C:\\toss\\Fantasy_Survival\\Fantasy_Survival\\Assets\\Scenes\\BattleMap\\CameraFollow.cs",
+              "RelativeToolTip": "Assets\\Scenes\\BattleMap\\CameraFollow.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAABMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-04T08:36:11.927Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 40,
+              "Title": "CellularAutomataMapGenerator.cs",
+              "DocumentMoniker": "C:\\toss\\Fantasy_Survival\\Fantasy_Survival\\Assets\\Scenes\\BattleMap\\Map\\CellularAutomataMapGenerator.cs",
+              "RelativeDocumentMoniker": "Assets\\Scenes\\BattleMap\\Map\\CellularAutomataMapGenerator.cs",
+              "ToolTip": "C:\\toss\\Fantasy_Survival\\Fantasy_Survival\\Assets\\Scenes\\BattleMap\\Map\\CellularAutomataMapGenerator.cs",
+              "RelativeToolTip": "Assets\\Scenes\\BattleMap\\Map\\CellularAutomataMapGenerator.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAIBJwCcAAAA8AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-11T06:23:51.563Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 41,
+              "Title": "SelectCharacter.cs",
+              "DocumentMoniker": "C:\\toss\\Fantasy_Survival\\Fantasy_Survival\\Assets\\Scenes\\CreateCharacter_Script\\SelectCharacter.cs",
+              "RelativeDocumentMoniker": "Assets\\Scenes\\CreateCharacter_Script\\SelectCharacter.cs",
+              "ToolTip": "C:\\toss\\Fantasy_Survival\\Fantasy_Survival\\Assets\\Scenes\\CreateCharacter_Script\\SelectCharacter.cs",
+              "RelativeToolTip": "Assets\\Scenes\\CreateCharacter_Script\\SelectCharacter.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAAwA8AAAA7AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-11T11:48:08.831Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 42,
+              "Title": "ButtonControl.cs",
+              "DocumentMoniker": "C:\\toss\\Fantasy_Survival\\Fantasy_Survival\\Assets\\Scenes\\CreateCharacter_Script\\ButtonControl.cs",
+              "RelativeDocumentMoniker": "Assets\\Scenes\\CreateCharacter_Script\\ButtonControl.cs",
+              "ToolTip": "C:\\toss\\Fantasy_Survival\\Fantasy_Survival\\Assets\\Scenes\\CreateCharacter_Script\\ButtonControl.cs",
+              "RelativeToolTip": "Assets\\Scenes\\CreateCharacter_Script\\ButtonControl.cs",
+              "ViewState": "AgIAAFwAAAAAAAAAAAAswA0AAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-28T04:42:24.827Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 52,
+              "Title": "SubMenu.cs",
+              "DocumentMoniker": "C:\\toss\\Fantasy_Survival\\Fantasy_Survival\\Assets\\Scenes\\MainScene\\SubMenu.cs",
+              "RelativeDocumentMoniker": "Assets\\Scenes\\MainScene\\SubMenu.cs",
+              "ToolTip": "C:\\toss\\Fantasy_Survival\\Fantasy_Survival\\Assets\\Scenes\\MainScene\\SubMenu.cs",
+              "RelativeToolTip": "Assets\\Scenes\\MainScene\\SubMenu.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAAQwCYAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-08T06:40:16.79Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 48,
+              "Title": "SettingsControl.cs",
+              "DocumentMoniker": "C:\\toss\\Fantasy_Survival\\Fantasy_Survival\\Assets\\Scenes\\MainScene\\SettingsControl.cs",
+              "RelativeDocumentMoniker": "Assets\\Scenes\\MainScene\\SettingsControl.cs",
+              "ToolTip": "C:\\toss\\Fantasy_Survival\\Fantasy_Survival\\Assets\\Scenes\\MainScene\\SettingsControl.cs",
+              "RelativeToolTip": "Assets\\Scenes\\MainScene\\SettingsControl.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-08T07:07:24.883Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 49,
+              "Title": "SettingsSlider.cs",
+              "DocumentMoniker": "C:\\toss\\Fantasy_Survival\\Fantasy_Survival\\Assets\\Scenes\\MainScene\\SettingsSlider.cs",
+              "RelativeDocumentMoniker": "Assets\\Scenes\\MainScene\\SettingsSlider.cs",
+              "ToolTip": "C:\\toss\\Fantasy_Survival\\Fantasy_Survival\\Assets\\Scenes\\MainScene\\SettingsSlider.cs",
+              "RelativeToolTip": "Assets\\Scenes\\MainScene\\SettingsSlider.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-08T07:07:30.229Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 43,
+              "Title": "SceneLoad_LS.cs",
+              "DocumentMoniker": "C:\\toss\\Fantasy_Survival\\Fantasy_Survival\\Assets\\Scenes\\LoginScene\\SceneLoad_LS.cs",
+              "RelativeDocumentMoniker": "Assets\\Scenes\\LoginScene\\SceneLoad_LS.cs",
+              "ToolTip": "C:\\toss\\Fantasy_Survival\\Fantasy_Survival\\Assets\\Scenes\\LoginScene\\SceneLoad_LS.cs",
+              "RelativeToolTip": "Assets\\Scenes\\LoginScene\\SceneLoad_LS.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-08T07:10:44.173Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 50,
+              "Title": "MainPrefKeys.cs",
+              "DocumentMoniker": "C:\\toss\\Fantasy_Survival\\Fantasy_Survival\\Assets\\Scenes\\MainScene\\MainPrefKeys.cs",
+              "RelativeDocumentMoniker": "Assets\\Scenes\\MainScene\\MainPrefKeys.cs",
+              "ToolTip": "C:\\toss\\Fantasy_Survival\\Fantasy_Survival\\Assets\\Scenes\\MainScene\\MainPrefKeys.cs",
+              "RelativeToolTip": "Assets\\Scenes\\MainScene\\MainPrefKeys.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-05T08:34:56.381Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 51,
+              "Title": "OnOffButton.cs",
+              "DocumentMoniker": "C:\\toss\\Fantasy_Survival\\Fantasy_Survival\\Assets\\Scenes\\MainScene\\OnOffButton.cs",
+              "RelativeDocumentMoniker": "Assets\\Scenes\\MainScene\\OnOffButton.cs",
+              "ToolTip": "C:\\toss\\Fantasy_Survival\\Fantasy_Survival\\Assets\\Scenes\\MainScene\\OnOffButton.cs",
+              "RelativeToolTip": "Assets\\Scenes\\MainScene\\OnOffButton.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAAwCEAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-05T08:34:54.664Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 53,
+              "Title": "PannelControl.cs",
+              "DocumentMoniker": "C:\\toss\\Fantasy_Survival\\Fantasy_Survival\\Assets\\Scenes\\MainScene\\PannelControl.cs",
+              "RelativeDocumentMoniker": "Assets\\Scenes\\MainScene\\PannelControl.cs",
+              "ToolTip": "C:\\toss\\Fantasy_Survival\\Fantasy_Survival\\Assets\\Scenes\\MainScene\\PannelControl.cs",
+              "RelativeToolTip": "Assets\\Scenes\\MainScene\\PannelControl.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-05T04:56:08.501Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 45,
+              "Title": "Status.cs",
+              "DocumentMoniker": "C:\\toss\\Fantasy_Survival\\Fantasy_Survival\\Assets\\Scenes\\Script\\Status.cs",
+              "RelativeDocumentMoniker": "Assets\\Scenes\\Script\\Status.cs",
+              "ToolTip": "C:\\toss\\Fantasy_Survival\\Fantasy_Survival\\Assets\\Scenes\\Script\\Status.cs",
+              "RelativeToolTip": "Assets\\Scenes\\Script\\Status.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-30T06:54:53.124Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 46,
+              "Title": "StatDataManager.cs",
+              "DocumentMoniker": "C:\\toss\\Fantasy_Survival\\Fantasy_Survival\\Assets\\Scenes\\Script\\StatDataManager.cs",
+              "RelativeDocumentMoniker": "Assets\\Scenes\\Script\\StatDataManager.cs",
+              "ToolTip": "C:\\toss\\Fantasy_Survival\\Fantasy_Survival\\Assets\\Scenes\\Script\\StatDataManager.cs",
+              "RelativeToolTip": "Assets\\Scenes\\Script\\StatDataManager.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABsAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-30T05:13:27.528Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 44,
+              "Title": "SceneLoader.cs",
+              "DocumentMoniker": "C:\\toss\\Fantasy_Survival\\Fantasy_Survival\\Assets\\Scenes\\Script\\SceneLoader.cs",
+              "RelativeDocumentMoniker": "Assets\\Scenes\\Script\\SceneLoader.cs",
+              "ToolTip": "C:\\toss\\Fantasy_Survival\\Fantasy_Survival\\Assets\\Scenes\\Script\\SceneLoader.cs",
+              "RelativeToolTip": "Assets\\Scenes\\Script\\SceneLoader.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-29T04:05:56.154Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 47,
+              "Title": "ExpTableGenerator.cs",
+              "DocumentMoniker": "C:\\toss\\Fantasy_Survival\\Fantasy_Survival\\Assets\\Scenes\\Script\\ExpTableGenerator.cs",
+              "RelativeDocumentMoniker": "Assets\\Scenes\\Script\\ExpTableGenerator.cs",
+              "ToolTip": "C:\\toss\\Fantasy_Survival\\Fantasy_Survival\\Assets\\Scenes\\Script\\ExpTableGenerator.cs",
+              "RelativeToolTip": "Assets\\Scenes\\Script\\ExpTableGenerator.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-27T06:31:25.511Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 58,
+              "Title": "PhysicsConstraintData.cs",
+              "DocumentMoniker": "C:\\toss\\Fantasy_Survival\\Fantasy_Survival\\Assets\\Spine\\Runtime\\spine-csharp\\PhysicsConstraintData.cs",
+              "RelativeDocumentMoniker": "Assets\\Spine\\Runtime\\spine-csharp\\PhysicsConstraintData.cs",
+              "ToolTip": "C:\\toss\\Fantasy_Survival\\Fantasy_Survival\\Assets\\Spine\\Runtime\\spine-csharp\\PhysicsConstraintData.cs",
+              "RelativeToolTip": "Assets\\Spine\\Runtime\\spine-csharp\\PhysicsConstraintData.cs",
+              "ViewState": "AgIAACsAAAAAAAAAAAAQwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-27T06:23:34.968Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 57,
+              "Title": "MathUtils.cs",
+              "DocumentMoniker": "C:\\toss\\Fantasy_Survival\\Fantasy_Survival\\Assets\\Spine\\Runtime\\spine-csharp\\MathUtils.cs",
+              "RelativeDocumentMoniker": "Assets\\Spine\\Runtime\\spine-csharp\\MathUtils.cs",
+              "ToolTip": "C:\\toss\\Fantasy_Survival\\Fantasy_Survival\\Assets\\Spine\\Runtime\\spine-csharp\\MathUtils.cs",
+              "RelativeToolTip": "Assets\\Spine\\Runtime\\spine-csharp\\MathUtils.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-27T06:23:34.073Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 56,
+              "Title": "IkConstraint.cs",
+              "DocumentMoniker": "C:\\toss\\Fantasy_Survival\\Fantasy_Survival\\Assets\\Spine\\Runtime\\spine-csharp\\IkConstraint.cs",
+              "RelativeDocumentMoniker": "Assets\\Spine\\Runtime\\spine-csharp\\IkConstraint.cs",
+              "ToolTip": "C:\\toss\\Fantasy_Survival\\Fantasy_Survival\\Assets\\Spine\\Runtime\\spine-csharp\\IkConstraint.cs",
+              "RelativeToolTip": "Assets\\Spine\\Runtime\\spine-csharp\\IkConstraint.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-27T06:23:33.182Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

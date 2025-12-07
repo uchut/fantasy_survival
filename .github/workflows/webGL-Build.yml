@@ -1,0 +1,64 @@
+name: Unity WebGL → Deploy
+
+on:
+  push:
+    branches: [ "Build", "main" ]            # Build랑 main 브랜치 푸시 시 자동 실행
+  workflow_dispatch:                 # 수동 실행 지원
+
+env:
+  UNITY_VERSION: 6000.0.51f1
+  PROJECT_PATH: .
+  BUILD_NAME: WebGL
+  BUILDS_PATH: build
+
+jobs:
+  build-webgl:
+    name: Build (WebGL)
+    runs-on: ubuntu-latest
+    
+    steps:
+      - name: Checkout (with LFS)
+        uses: actions/checkout@v4
+        with:
+          lfs: true
+          submodules: recursive
+      - name: Free disk space
+        run: |
+          sudo rm -rf /usr/share/dotnet
+          sudo rm -rf /opt/ghc
+          sudo rm -rf /usr/local/share/boost
+          sudo rm -rf "$AGENT_TOOLSDIRECTORY"
+          docker system prune -af
+          docker volume prune -f
+          sudo apt-get clean
+          df -h
+          
+      - name: Cache Unity Library
+        uses: actions/cache@v4
+        with:
+          path: ${{ env.PROJECT_PATH }}/Library
+          key: Library-${{ env.BUILD_NAME }}-WebGL-${{ hashFiles('**/Packages/manifest.json') }}
+          restore-keys: |
+            Library-${{ env.BUILD_NAME }}-WebGL-
+            Library-
+
+      - name: Build WebGL
+        uses: game-ci/unity-builder@v4
+        env:
+          UNITY_EMAIL: ${{ secrets.UNITY_EMAIL }}
+          UNITY_PASSWORD: ${{ secrets.UNITY_PASSWORD }}
+          UNITY_LICENSE: ${{ secrets.UNITY_LICENSE }}
+        with:
+          projectPath: ${{ env.PROJECT_PATH }}
+          unityVersion: ${{ env.UNITY_VERSION }}
+          targetPlatform: WebGL
+          allowDirtyBuild: true
+          buildName: ${{ env.BUILD_NAME }}
+          buildsPath: ${{ env.BUILDS_PATH }}
+
+      - name: Upload artifact (WebGL folder contents)
+        uses: actions/upload-artifact@v4
+        with:
+          name: webgl-build
+          path: ${{ env.BUILDS_PATH }}/${{ env.BUILD_NAME }}/
+          if-no-files-found: error

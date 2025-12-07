@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: b97680d7bad959f438e2b75c6a09c7f9
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 9100000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 311202
+  packageName: Animated 2d Evolution Plant Pack 1
+  packageVersion: 1.0
+  assetPath: Assets/BlackBirdTeam/PlantPack1/Spine/Model/LeafFox/LeafFox2/leafFox2_Controller.controller
+  uploadId: 733000
