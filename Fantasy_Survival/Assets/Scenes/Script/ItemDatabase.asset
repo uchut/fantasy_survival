@@ -1,0 +1,1774 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e9d854fd83547364a9eb5c0f016477a1, type: 3}
+  m_Name: ItemDatabase
+  m_EditorClassIdentifier: 
+  gradeFrames:
+  - grade: 0
+    frameSprite: {fileID: 21300000, guid: 356c0b18fbd3e4e94a7e05ae60d72575, type: 3}
+  - grade: 1
+    frameSprite: {fileID: 21300000, guid: 356c0b18fbd3e4e94a7e05ae60d72575, type: 3}
+  - grade: 2
+    frameSprite: {fileID: 21300000, guid: 38b5dbcdbb36e4957abdff78cfe48537, type: 3}
+  - grade: 3
+    frameSprite: {fileID: 21300000, guid: 74670eb495c42448db0be880cfa86790, type: 3}
+  - grade: 4
+    frameSprite: {fileID: 21300000, guid: 70db338447d354c36a0975fb616b135e, type: 3}
+  - grade: 5
+    frameSprite: {fileID: 21300000, guid: be53c2d198c7d4210888d879a530f0f7, type: 3}
+  defaultFrame: {fileID: 21300000, guid: c826693ae02fa41c0adbcaf857eb3840, type: 3}
+  gridCategories:
+  - categoryName: Hair
+    skinPrefix: HAIR/
+    manualIcons:
+    - skinName: HAIR/hairA_a
+      icon: {fileID: -3033253052430608597, guid: 614659a5cf2354641ba35a0ada2362e6, type: 3}
+      grade: 0
+      requiredJob: 0
+    - skinName: HAIR/hairA_a1
+      icon: {fileID: -3033253052430608597, guid: 891f4397499c08146bffd0e048cbf412, type: 3}
+      grade: 0
+      requiredJob: 0
+    - skinName: HAIR/hairA_a2
+      icon: {fileID: -3033253052430608597, guid: 55c552ab441a55d4ea6853cfeed10bb0, type: 3}
+      grade: 0
+      requiredJob: 0
+    - skinName: HAIR/hairA_a3
+      icon: {fileID: -3033253052430608597, guid: 604e2cf3f0f09ba46bb6821231c1024b, type: 3}
+      grade: 0
+      requiredJob: 0
+    - skinName: HAIR/hairA_a4
+      icon: {fileID: -3033253052430608597, guid: 2a45209f6e8026b4695ecebe85e96b90, type: 3}
+      grade: 0
+      requiredJob: 0
+    - skinName: HAIR/hairA_a5
+      icon: {fileID: -3033253052430608597, guid: 315922e98b3307c41beeb5b8717e5bf8, type: 3}
+      grade: 0
+      requiredJob: 0
+    - skinName: HAIR/hairA_a6
+      icon: {fileID: -3033253052430608597, guid: 06f6817fff87f2b4496c82445c68971e, type: 3}
+      grade: 0
+      requiredJob: 0
+    - skinName: HAIR/hairA_a7
+      icon: {fileID: -3033253052430608597, guid: 4e4e0755079cc9e45a8918d053886594, type: 3}
+      grade: 0
+      requiredJob: 0
+    - skinName: HAIR/hairA_a8
+      icon: {fileID: -3033253052430608597, guid: 7552f19867cce874e955c924f9535c8c, type: 3}
+      grade: 0
+      requiredJob: 0
+    - skinName: HAIR/hairA_a9
+      icon: {fileID: -3033253052430608597, guid: 8a3c41dfb7d799c42b625df9a77fafdf, type: 3}
+      grade: 0
+      requiredJob: 0
+    - skinName: HAIR/hairA_a10
+      icon: {fileID: -3033253052430608597, guid: 337c5bd38d6e81049bb78998716a9dbe, type: 3}
+      grade: 0
+      requiredJob: 0
+    - skinName: HAIR/hairA_a11
+      icon: {fileID: -3033253052430608597, guid: cbf5eedeae3a28748b7248c8075a04f8, type: 3}
+      grade: 0
+      requiredJob: 0
+    - skinName: HAIR/hairA_a12
+      icon: {fileID: -3033253052430608597, guid: 744e9217b07f8654eb53b2763d7c1405, type: 3}
+      grade: 0
+      requiredJob: 0
+    - skinName: HAIR/hairA_b
+      icon: {fileID: -3033253052430608597, guid: 657a3dd3146abdf47a5b418cc820ea06, type: 3}
+      grade: 0
+      requiredJob: 0
+    - skinName: HAIR/hairA_b1
+      icon: {fileID: -3033253052430608597, guid: d5574dda22d03e54388b48245bb5da1b, type: 3}
+      grade: 0
+      requiredJob: 0
+    - skinName: HAIR/hairA_b2
+      icon: {fileID: -3033253052430608597, guid: 12b46d288aac5ae4982c483a9b78bda7, type: 3}
+      grade: 0
+      requiredJob: 0
+    - skinName: HAIR/hairA_b3
+      icon: {fileID: -3033253052430608597, guid: a49150ba494a0e9418fe5fd4ee7bde80, type: 3}
+      grade: 0
+      requiredJob: 0
+    - skinName: HAIR/hairA_b4
+      icon: {fileID: -3033253052430608597, guid: a81881787616ee04cb9c13f0fb757c70, type: 3}
+      grade: 0
+      requiredJob: 0
+    - skinName: HAIR/hairA_b5
+      icon: {fileID: -3033253052430608597, guid: 0c74271baf032aa48a12f92a7e0ae22c, type: 3}
+      grade: 0
+      requiredJob: 0
+    - skinName: HAIR/hairA_b6
+      icon: {fileID: -3033253052430608597, guid: ca933f08e8064fd438675af368a62778, type: 3}
+      grade: 0
+      requiredJob: 0
+    - skinName: HAIR/hairA_b7
+      icon: {fileID: -3033253052430608597, guid: 1a3493ccf41d1a44da89e82ee9c75c94, type: 3}
+      grade: 0
+      requiredJob: 0
+    - skinName: HAIR/hairA_b8
+      icon: {fileID: -3033253052430608597, guid: e9da8fdc13d572740b1e138409c92844, type: 3}
+      grade: 0
+      requiredJob: 0
+    - skinName: HAIR/hairA_b9
+      icon: {fileID: -3033253052430608597, guid: d14a092734de34741b9c1900835a3e51, type: 3}
+      grade: 0
+      requiredJob: 0
+    - skinName: HAIR/hairA_b10
+      icon: {fileID: -3033253052430608597, guid: e5311a33c4468954bb5cc12c9901c870, type: 3}
+      grade: 0
+      requiredJob: 0
+    - skinName: HAIR/hairA_b11
+      icon: {fileID: -3033253052430608597, guid: 202e00f5537ebb44596fb2ca6d24026d, type: 3}
+      grade: 0
+      requiredJob: 0
+    - skinName: HAIR/hairA_b12
+      icon: {fileID: -3033253052430608597, guid: 91df411f401334147a75db6b42292c89, type: 3}
+      grade: 0
+      requiredJob: 0
+    - skinName: HAIR/hairA_c
+      icon: {fileID: -3033253052430608597, guid: d51b137d63c702e4cb035fdaa182cdf8, type: 3}
+      grade: 0
+      requiredJob: 0
+    - skinName: HAIR/hairA_c1
+      icon: {fileID: -3033253052430608597, guid: 44a387b50cba62b4a97f30389f4350ae, type: 3}
+      grade: 0
+      requiredJob: 0
+    - skinName: HAIR/hairA_c2
+      icon: {fileID: -3033253052430608597, guid: ec9e28280c730574794a7e872bea850a, type: 3}
+      grade: 0
+      requiredJob: 0
+    - skinName: HAIR/hairA_c3
+      icon: {fileID: -3033253052430608597, guid: f03e467f7d8d3934d9d477acca6203f5, type: 3}
+      grade: 0
+      requiredJob: 0
+    - skinName: HAIR/hairA_c4
+      icon: {fileID: -3033253052430608597, guid: 6d3cc49d576ba3841bba8f8591cf4d9b, type: 3}
+      grade: 0
+      requiredJob: 0
+    - skinName: HAIR/hairA_c5
+      icon: {fileID: -3033253052430608597, guid: 73b9d0d0077aae54a9c518fc4d3c8188, type: 3}
+      grade: 0
+      requiredJob: 0
+    - skinName: HAIR/hairA_c6
+      icon: {fileID: -3033253052430608597, guid: 220dc428a60ab0e4cbae7934c060a73a, type: 3}
+      grade: 0
+      requiredJob: 0
+    - skinName: HAIR/hairA_c7
+      icon: {fileID: -3033253052430608597, guid: e9f06818a582db84f91dc418b0163a14, type: 3}
+      grade: 0
+      requiredJob: 0
+    - skinName: HAIR/hairA_c8
+      icon: {fileID: -3033253052430608597, guid: e98252bb45c3b0847833d01545326122, type: 3}
+      grade: 0
+      requiredJob: 0
+    - skinName: HAIR/hairA_c9
+      icon: {fileID: -3033253052430608597, guid: 854cf15400491a143a934b9880368395, type: 3}
+      grade: 0
+      requiredJob: 0
+    - skinName: HAIR/hairA_c10
+      icon: {fileID: -3033253052430608597, guid: 19ae601cee805064b8a013fd1a37df0c, type: 3}
+      grade: 0
+      requiredJob: 0
+    - skinName: HAIR/hairA_c11
+      icon: {fileID: -3033253052430608597, guid: 4b4536b4f147c0044b1ed902e72166e9, type: 3}
+      grade: 0
+      requiredJob: 0
+    - skinName: HAIR/hairA_c12
+      icon: {fileID: -3033253052430608597, guid: 7ba92ae9a5b595d4aae82dd39e815d28, type: 3}
+      grade: 0
+      requiredJob: 0
+    - skinName: HAIR/hairB_a
+      icon: {fileID: -3033253052430608597, guid: 6f6444c2e4bc9974c93617e2029ca5a0, type: 3}
+      grade: 0
+      requiredJob: 0
+    - skinName: HAIR/hairB_a1
+      icon: {fileID: -3033253052430608597, guid: 71a5551aaf23a9846b704539f46b5efb, type: 3}
+      grade: 0
+      requiredJob: 0
+    - skinName: HAIR/hairB_a2
+      icon: {fileID: -3033253052430608597, guid: 4c582befa8a96ec4ca51fcda2dd6babd, type: 3}
+      grade: 0
+      requiredJob: 0
+    - skinName: HAIR/hairB_a3
+      icon: {fileID: -3033253052430608597, guid: 6fd5329e146867145aa8717bd050e405, type: 3}
+      grade: 0
+      requiredJob: 0
+    - skinName: HAIR/hairB_a4
+      icon: {fileID: -3033253052430608597, guid: b778301a2f8c9914cbf827f1f522d694, type: 3}
+      grade: 0
+      requiredJob: 0
+    - skinName: HAIR/hairB_a5
+      icon: {fileID: -3033253052430608597, guid: 97e38c41611cb874d80da315305a2cc2, type: 3}
+      grade: 0
+      requiredJob: 0
+    - skinName: HAIR/hairB_a6
+      icon: {fileID: 0}
+      grade: 0
+      requiredJob: 0
+    - skinName: HAIR/hairB_a7
+      icon: {fileID: 0}
+      grade: 0
+      requiredJob: 0
+    - skinName: HAIR/hairB_a8
+      icon: {fileID: 0}
+      grade: 0
+      requiredJob: 0
+    - skinName: HAIR/hairB_a9
+      icon: {fileID: 0}
+      grade: 0
+      requiredJob: 0
+    - skinName: HAIR/hairB_a10
+      icon: {fileID: 0}
+      grade: 0
+      requiredJob: 0
+    - skinName: HAIR/hairB_a11
+      icon: {fileID: 0}
+      grade: 0
+      requiredJob: 0
+    - skinName: HAIR/hairB_a12
+      icon: {fileID: 0}
+      grade: 0
+      requiredJob: 0
+    - skinName: HAIR/hairB_b
+      icon: {fileID: -3033253052430608597, guid: e50bf51a711e67d4c8a89a57e8d41ffc, type: 3}
+      grade: 0
+      requiredJob: 0
+    - skinName: HAIR/hairB_b1
+      icon: {fileID: -3033253052430608597, guid: 45d286ec6a7597946847dcb22f2820cb, type: 3}
+      grade: 0
+      requiredJob: 0
+    - skinName: HAIR/hairB_b2
+      icon: {fileID: -3033253052430608597, guid: 815ca51abe0a3c24e8dd8d4682c95219, type: 3}
+      grade: 0
+      requiredJob: 0
+    - skinName: HAIR/hairB_b3
+      icon: {fileID: 0}
+      grade: 0
+      requiredJob: 0
+    - skinName: HAIR/hairB_b4
+      icon: {fileID: 0}
+      grade: 0
+      requiredJob: 0
+    - skinName: HAIR/hairB_b5
+      icon: {fileID: 0}
+      grade: 0
+      requiredJob: 0
+    - skinName: HAIR/hairB_b6
+      icon: {fileID: 0}
+      grade: 0
+      requiredJob: 0
+    - skinName: HAIR/hairB_b7
+      icon: {fileID: 0}
+      grade: 0
+      requiredJob: 0
+    - skinName: HAIR/hairB_b8
+      icon: {fileID: 0}
+      grade: 0
+      requiredJob: 0
+    - skinName: HAIR/hairB_b9
+      icon: {fileID: 0}
+      grade: 0
+      requiredJob: 0
+    - skinName: HAIR/hairB_b10
+      icon: {fileID: 0}
+      grade: 0
+      requiredJob: 0
+    - skinName: HAIR/hairB_b11
+      icon: {fileID: 0}
+      grade: 0
+      requiredJob: 0
+    - skinName: HAIR/hairB_b12
+      icon: {fileID: 0}
+      grade: 0
+      requiredJob: 0
+    - skinName: HAIR/hairB_c
+      icon: {fileID: 0}
+      grade: 0
+      requiredJob: 0
+    - skinName: HAIR/hairB_c1
+      icon: {fileID: 0}
+      grade: 0
+      requiredJob: 0
+    - skinName: HAIR/hairB_c2
+      icon: {fileID: 0}
+      grade: 0
+      requiredJob: 0
+    - skinName: HAIR/hairB_c3
+      icon: {fileID: 0}
+      grade: 0
+      requiredJob: 0
+    - skinName: HAIR/hairB_c4
+      icon: {fileID: 0}
+      grade: 0
+      requiredJob: 0
+    - skinName: HAIR/hairB_c5
+      icon: {fileID: 0}
+      grade: 0
+      requiredJob: 0
+    - skinName: HAIR/hairB_c6
+      icon: {fileID: 0}
+      grade: 0
+      requiredJob: 0
+    - skinName: HAIR/hairB_c7
+      icon: {fileID: 0}
+      grade: 0
+      requiredJob: 0
+    - skinName: HAIR/hairB_c8
+      icon: {fileID: 0}
+      grade: 0
+      requiredJob: 0
+    - skinName: HAIR/hairB_c9
+      icon: {fileID: 0}
+      grade: 0
+      requiredJob: 0
+    - skinName: HAIR/hairB_c10
+      icon: {fileID: 0}
+      grade: 0
+      requiredJob: 0
+    - skinName: HAIR/hairB_c11
+      icon: {fileID: 0}
+      grade: 0
+      requiredJob: 0
+    - skinName: HAIR/hairB_c12
+      icon: {fileID: 0}
+      grade: 0
+      requiredJob: 0
+    currentIndex: 2
+    availableSkins:
+    - HAIR/hairA_a
+    - HAIR/hairA_a1
+    - HAIR/hairA_a2
+    - HAIR/hairA_a3
+    - HAIR/hairA_a4
+    - HAIR/hairA_a5
+    - HAIR/hairA_a6
+    - HAIR/hairA_a7
+    - HAIR/hairA_a8
+    - HAIR/hairA_a9
+    - HAIR/hairA_a10
+    - HAIR/hairA_a11
+    - HAIR/hairA_a12
+    - HAIR/hairA_b
+    - HAIR/hairA_b1
+    - HAIR/hairA_b2
+    - HAIR/hairA_b3
+    - HAIR/hairA_b4
+    - HAIR/hairA_b5
+    - HAIR/hairA_b6
+    - HAIR/hairA_b7
+    - HAIR/hairA_b8
+    - HAIR/hairA_b9
+    - HAIR/hairA_b10
+    - HAIR/hairA_b11
+    - HAIR/hairA_b12
+    - HAIR/hairA_c
+    - HAIR/hairA_c1
+    - HAIR/hairA_c2
+    - HAIR/hairA_c3
+    - HAIR/hairA_c4
+    - HAIR/hairA_c5
+    - HAIR/hairA_c6
+    - HAIR/hairA_c7
+    - HAIR/hairA_c8
+    - HAIR/hairA_c9
+    - HAIR/hairA_c10
+    - HAIR/hairA_c11
+    - HAIR/hairA_c12
+    - HAIR/hairB_a
+    - HAIR/hairB_a1
+    - HAIR/hairB_a2
+    - HAIR/hairB_a3
+    - HAIR/hairB_a4
+    - HAIR/hairB_a5
+    - HAIR/hairB_a6
+    - HAIR/hairB_a7
+    - HAIR/hairB_a8
+    - HAIR/hairB_a9
+    - HAIR/hairB_a10
+    - HAIR/hairB_a11
+    - HAIR/hairB_a12
+    - HAIR/hairB_b
+    - HAIR/hairB_b1
+    - HAIR/hairB_b2
+    - HAIR/hairB_b3
+    - HAIR/hairB_b4
+    - HAIR/hairB_b5
+    - HAIR/hairB_b6
+    - HAIR/hairB_b7
+    - HAIR/hairB_b8
+    - HAIR/hairB_b9
+    - HAIR/hairB_b10
+    - HAIR/hairB_b11
+    - HAIR/hairB_b12
+    - HAIR/hairB_c
+    - HAIR/hairB_c1
+    - HAIR/hairB_c2
+    - HAIR/hairB_c3
+    - HAIR/hairB_c4
+    - HAIR/hairB_c5
+    - HAIR/hairB_c6
+    - HAIR/hairB_c7
+    - HAIR/hairB_c8
+    - HAIR/hairB_c9
+    - HAIR/hairB_c10
+    - HAIR/hairB_c11
+    - HAIR/hairB_c12
+  - categoryName: head
+    skinPrefix: HEAD/
+    manualIcons:
+    - skinName: HEAD/headA
+      icon: {fileID: 6943535168657398750, guid: 9c05926070520824390e168607a66a06, type: 3}
+      grade: 0
+      requiredJob: 0
+    - skinName: HEAD/headA1
+      icon: {fileID: 6943535168657398750, guid: aebeb6a2a83a29144976178176ab3a48, type: 3}
+      grade: 0
+      requiredJob: 0
+    - skinName: HEAD/headA2
+      icon: {fileID: 6943535168657398750, guid: 566f53bf0eae56d41878e507aa0d8a6c, type: 3}
+      grade: 0
+      requiredJob: 0
+    - skinName: HEAD/headA3
+      icon: {fileID: 6943535168657398750, guid: 7411c58a03d149e4989855c17388d65f, type: 3}
+      grade: 0
+      requiredJob: 0
+    - skinName: HEAD/headA4
+      icon: {fileID: 6943535168657398750, guid: cde19b2df24b3f84d9f5d2574488b6c0, type: 3}
+      grade: 0
+      requiredJob: 0
+    - skinName: HEAD/headA5
+      icon: {fileID: 6943535168657398750, guid: d6e7b663f06910f4886c1d2dcfe2dfd6, type: 3}
+      grade: 0
+      requiredJob: 0
+    - skinName: HEAD/headA6
+      icon: {fileID: 6943535168657398750, guid: a5892478adb9b0440a277cb20acd584d, type: 3}
+      grade: 0
+      requiredJob: 0
+    - skinName: HEAD/headB
+      icon: {fileID: 6943535168657398750, guid: b083c8010049b134c9ae3d40072e2ef0, type: 3}
+      grade: 0
+      requiredJob: 0
+    - skinName: HEAD/headB1
+      icon: {fileID: 6943535168657398750, guid: 777b2fced1b7ec140bbd32e4f3f8376c, type: 3}
+      grade: 0
+      requiredJob: 0
+    - skinName: HEAD/headB2
+      icon: {fileID: 6943535168657398750, guid: 9db8fc19d13e3dd42871e73c1e4d5749, type: 3}
+      grade: 0
+      requiredJob: 0
+    - skinName: HEAD/headB3
+      icon: {fileID: 6943535168657398750, guid: 5b26b310cafd74048a50d88f3eae6e30, type: 3}
+      grade: 0
+      requiredJob: 0
+    - skinName: HEAD/headB4
+      icon: {fileID: 6943535168657398750, guid: bafde9d85d2762344822f5c8cbdc7fc2, type: 3}
+      grade: 0
+      requiredJob: 0
+    - skinName: HEAD/headB5
+      icon: {fileID: 6943535168657398750, guid: eda1f45d3cf0b6a49b46bc430eccf94d, type: 3}
+      grade: 0
+      requiredJob: 0
+    - skinName: HEAD/headB6
+      icon: {fileID: 6943535168657398750, guid: 2b9b95b51cb0bdc458a5e9f605ecc5d2, type: 3}
+      grade: 0
+      requiredJob: 0
+    currentIndex: 2
+    availableSkins:
+    - HEAD/headA
+    - HEAD/headA1
+    - HEAD/headA2
+    - HEAD/headA3
+    - HEAD/headA4
+    - HEAD/headA5
+    - HEAD/headA6
+    - HEAD/headB
+    - HEAD/headB1
+    - HEAD/headB2
+    - HEAD/headB3
+    - HEAD/headB4
+    - HEAD/headB5
+    - HEAD/headB6
+  - categoryName: body
+    skinPrefix: BODY/
+    manualIcons:
+    - skinName: BODY/archer_common1
+      icon: {fileID: 2455513822275430761, guid: f03954e395c3e9249ac16fd2c0eb9b44, type: 3}
+      grade: 0
+      requiredJob: 0
+    - skinName: BODY/archer_common2
+      icon: {fileID: 2455513822275430761, guid: b0353aa2518aa4749862dec2cd02eef3, type: 3}
+      grade: 0
+      requiredJob: 0
+    - skinName: BODY/archer_epic1
+      icon: {fileID: 2455513822275430761, guid: 6d7cf9f792b00e84f812491421002110, type: 3}
+      grade: 0
+      requiredJob: 0
+    - skinName: BODY/archer_epic2
+      icon: {fileID: 2455513822275430761, guid: 906946d2cf8255d4cbcbb26b5f2bd8d4, type: 3}
+      grade: 0
+      requiredJob: 0
+    - skinName: BODY/archer_legendary1
+      icon: {fileID: 2455513822275430761, guid: 7b3634644e7e54f45b6405564958fa9e, type: 3}
+      grade: 0
+      requiredJob: 0
+    - skinName: BODY/archer_legendary2
+      icon: {fileID: 2455513822275430761, guid: e0c52b902eef92747b27681185ddeb14, type: 3}
+      grade: 0
+      requiredJob: 0
+    - skinName: BODY/archer_rare1
+      icon: {fileID: 2455513822275430761, guid: 1038f0cb5b3cca0429fa5270b35cf196, type: 3}
+      grade: 0
+      requiredJob: 0
+    - skinName: BODY/archer_rare2
+      icon: {fileID: 2455513822275430761, guid: f70ee75b5a4bd7044955b1fe3b4baf4f, type: 3}
+      grade: 0
+      requiredJob: 0
+    - skinName: BODY/archer_uncommon1
+      icon: {fileID: 2455513822275430761, guid: 7840dcef1c26e604280968e707c73a55, type: 3}
+      grade: 0
+      requiredJob: 0
+    - skinName: BODY/archer_uncommon2
+      icon: {fileID: 2455513822275430761, guid: 4a425f14ae1db594986acdf42786dd40, type: 3}
+      grade: 0
+      requiredJob: 0
+    - skinName: BODY/base
+      icon: {fileID: 2455513822275430761, guid: 9d6c8d34433d31248b26034abc76497d, type: 3}
+      grade: 0
+      requiredJob: 0
+    - skinName: BODY/knight_common1
+      icon: {fileID: 2455513822275430761, guid: 4f4b8409c6eaef8448369a43b49a9f15, type: 3}
+      grade: 0
+      requiredJob: 0
+    - skinName: BODY/knight_common2
+      icon: {fileID: 2455513822275430761, guid: 86e36dc98e2c4914990c1da716a40bd0, type: 3}
+      grade: 0
+      requiredJob: 0
+    - skinName: BODY/knight_epic1
+      icon: {fileID: 2455513822275430761, guid: 925908e0351b81b43b440c25fa0b0c3c, type: 3}
+      grade: 0
+      requiredJob: 0
+    - skinName: BODY/knight_epic2
+      icon: {fileID: 2455513822275430761, guid: 3a2f5e3068f61a04585952c7084502d8, type: 3}
+      grade: 0
+      requiredJob: 0
+    - skinName: BODY/knight_legendary1
+      icon: {fileID: 2455513822275430761, guid: c3d78838b0ae0df46b491514546eb4a6, type: 3}
+      grade: 0
+      requiredJob: 0
+    - skinName: BODY/knight_legendary2
+      icon: {fileID: 2455513822275430761, guid: 02645467ac75ef44d8c85dba98ad7880, type: 3}
+      grade: 0
+      requiredJob: 0
+    - skinName: BODY/knight_rare1
+      icon: {fileID: 2455513822275430761, guid: 1ab4752cc80e7064c8f0a753ef0e32a4, type: 3}
+      grade: 0
+      requiredJob: 0
+    - skinName: BODY/knight_rare2
+      icon: {fileID: 2455513822275430761, guid: 6897f67478a763646b4105e62ad474d6, type: 3}
+      grade: 0
+      requiredJob: 0
+    - skinName: BODY/knight_uncommon1
+      icon: {fileID: 2455513822275430761, guid: 49a95485490dd104eb54a3106c0641f7, type: 3}
+      grade: 0
+      requiredJob: 0
+    - skinName: BODY/knight_uncommon2
+      icon: {fileID: 2455513822275430761, guid: c2d44b2b016f90144af743aa34e07bed, type: 3}
+      grade: 0
+      requiredJob: 0
+    - skinName: BODY/rogue_common1
+      icon: {fileID: 2455513822275430761, guid: 3672f14c89292e2468d5db2caae73dd1, type: 3}
+      grade: 0
+      requiredJob: 0
+    - skinName: BODY/rogue_common2
+      icon: {fileID: 2455513822275430761, guid: 51a955f6f5069704f86b1a5949e891e6, type: 3}
+      grade: 0
+      requiredJob: 0
+    - skinName: BODY/rogue_epic1
+      icon: {fileID: 2455513822275430761, guid: 0a4a13d55f4393740b22d83ac12c5408, type: 3}
+      grade: 0
+      requiredJob: 0
+    - skinName: BODY/rogue_epic2
+      icon: {fileID: 2455513822275430761, guid: 2aac33eec93f804499c82abe3857b9ff, type: 3}
+      grade: 0
+      requiredJob: 0
+    - skinName: BODY/rogue_legendary1
+      icon: {fileID: 2455513822275430761, guid: 1af82a88711925c4ea4d0d06d98dd25d, type: 3}
+      grade: 0
+      requiredJob: 0
+    - skinName: BODY/rogue_legendary2
+      icon: {fileID: 2455513822275430761, guid: a050ddf9a12616443b153aa48095bbb0, type: 3}
+      grade: 0
+      requiredJob: 0
+    - skinName: BODY/rogue_rare1
+      icon: {fileID: 2455513822275430761, guid: 9ed95cf537d4f2e46b071cb74cece779, type: 3}
+      grade: 0
+      requiredJob: 0
+    - skinName: BODY/rogue_rare2
+      icon: {fileID: 2455513822275430761, guid: 33139965c1d3d6448809b351cb0bbfb3, type: 3}
+      grade: 0
+      requiredJob: 0
+    - skinName: BODY/rogue_uncommon1
+      icon: {fileID: 2455513822275430761, guid: 33395cabaf8e0da4f8cf83f5929ef199, type: 3}
+      grade: 0
+      requiredJob: 0
+    - skinName: BODY/rogue_uncommon2
+      icon: {fileID: 2455513822275430761, guid: 82ac7ba2886674942b6ea6e5c2fad184, type: 3}
+      grade: 0
+      requiredJob: 0
+    - skinName: BODY/warrior_common1
+      icon: {fileID: 2455513822275430761, guid: 56e6fa685fe31f64587e9c4381dfbb48, type: 3}
+      grade: 0
+      requiredJob: 0
+    - skinName: BODY/warrior_common2
+      icon: {fileID: 2455513822275430761, guid: da10e14da39318842a3e7b9b7f6814fa, type: 3}
+      grade: 0
+      requiredJob: 0
+    - skinName: BODY/warrior_epic1
+      icon: {fileID: 2455513822275430761, guid: df42a82479fece242b97eccb65b1ca11, type: 3}
+      grade: 0
+      requiredJob: 0
+    - skinName: BODY/warrior_epic2
+      icon: {fileID: 2455513822275430761, guid: d02e45b0f0432d64e83f1bd232ae2ac3, type: 3}
+      grade: 0
+      requiredJob: 0
+    - skinName: BODY/warrior_legendary1
+      icon: {fileID: 2455513822275430761, guid: 4e103afbb21b9ae4da7f23de4128e791, type: 3}
+      grade: 0
+      requiredJob: 0
+    - skinName: BODY/warrior_legendary2
+      icon: {fileID: 2455513822275430761, guid: e81e8b625cd09344eb82c2388b3ca05a, type: 3}
+      grade: 0
+      requiredJob: 0
+    - skinName: BODY/warrior_rare1
+      icon: {fileID: 2455513822275430761, guid: d7c775ba974c7ab468d2302f99950da8, type: 3}
+      grade: 0
+      requiredJob: 0
+    - skinName: BODY/warrior_rare2
+      icon: {fileID: 2455513822275430761, guid: 0c506b604188cfe4baa8800977ff9cff, type: 3}
+      grade: 0
+      requiredJob: 0
+    - skinName: BODY/warrior_uncommon1
+      icon: {fileID: 2455513822275430761, guid: c4193cd2ff4c7eb45ab59aa5e3bb64d3, type: 3}
+      grade: 0
+      requiredJob: 0
+    - skinName: BODY/warrior_uncommon2
+      icon: {fileID: 2455513822275430761, guid: 54475572f00263d4b876db91b2ad928e, type: 3}
+      grade: 0
+      requiredJob: 0
+    currentIndex: 11
+    availableSkins:
+    - BODY/archer_common1
+    - BODY/archer_common2
+    - BODY/archer_epic1
+    - BODY/archer_epic2
+    - BODY/archer_legendary1
+    - BODY/archer_legendary2
+    - BODY/archer_rare1
+    - BODY/archer_rare2
+    - BODY/archer_uncommon1
+    - BODY/archer_uncommon2
+    - BODY/base
+    - BODY/knight_common1
+    - BODY/knight_common2
+    - BODY/knight_epic1
+    - BODY/knight_epic2
+    - BODY/knight_legendary1
+    - BODY/knight_legendary2
+    - BODY/knight_rare1
+    - BODY/knight_rare2
+    - BODY/knight_uncommon1
+    - BODY/knight_uncommon2
+    - BODY/rogue_common1
+    - BODY/rogue_common2
+    - BODY/rogue_epic1
+    - BODY/rogue_epic2
+    - BODY/rogue_legendary1
+    - BODY/rogue_legendary2
+    - BODY/rogue_rare1
+    - BODY/rogue_rare2
+    - BODY/rogue_uncommon1
+    - BODY/rogue_uncommon2
+    - BODY/warrior_common1
+    - BODY/warrior_common2
+    - BODY/warrior_epic1
+    - BODY/warrior_epic2
+    - BODY/warrior_legendary1
+    - BODY/warrior_legendary2
+    - BODY/warrior_rare1
+    - BODY/warrior_rare2
+    - BODY/warrior_uncommon1
+    - BODY/warrior_uncommon2
+  - categoryName: righthand
+    skinPrefix: RIGHTHAND/
+    manualIcons:
+    - skinName: RIGHTHAND/Bow_Common1
+      icon: {fileID: 3264451785452876151, guid: 9a74a9139006fa744bffb9c11f138378, type: 3}
+      grade: 0
+      requiredJob: 0
+    - skinName: RIGHTHAND/Bow_Common2
+      icon: {fileID: 5455166309140574590, guid: 6a4741227498fc948a871b1be3d973ca, type: 3}
+      grade: 0
+      requiredJob: 0
+    - skinName: RIGHTHAND/Bow_Common3
+      icon: {fileID: -1037532021271584899, guid: 75aef17c75c467648941f8abbde1838e, type: 3}
+      grade: 0
+      requiredJob: 0
+    - skinName: RIGHTHAND/Bow_Common4
+      icon: {fileID: 2262531115340001534, guid: 6b5f7a68c789f5240963a7c01197078e, type: 3}
+      grade: 0
+      requiredJob: 0
+    - skinName: RIGHTHAND/Bow_Epic1
+      icon: {fileID: -5360251252829816496, guid: 10fce980ef5483b4aadf06f3edc09ef1, type: 3}
+      grade: 0
+      requiredJob: 0
+    - skinName: RIGHTHAND/Bow_Epic2
+      icon: {fileID: -7445277744474862516, guid: eb79417b1acde5a4aaf21cc3c8f2a84e, type: 3}
+      grade: 0
+      requiredJob: 0
+    - skinName: RIGHTHAND/Bow_Epic3
+      icon: {fileID: -523277168397105496, guid: b9e7b5d434f638544b872ede7a3622c1, type: 3}
+      grade: 0
+      requiredJob: 0
+    - skinName: RIGHTHAND/Bow_Epic4
+      icon: {fileID: 5652623074271962268, guid: 96892e30904c41f4faae354016aaa910, type: 3}
+      grade: 0
+      requiredJob: 0
+    - skinName: RIGHTHAND/Bow_Legendary1
+      icon: {fileID: 3185811239984752619, guid: e12df8fa7641b9e4a94855f319f14b35, type: 3}
+      grade: 0
+      requiredJob: 0
+    - skinName: RIGHTHAND/Bow_Legendary2
+      icon: {fileID: 5071299317370005080, guid: 3629f481aa50a984a961921de51cdb7e, type: 3}
+      grade: 0
+      requiredJob: 0
+    - skinName: RIGHTHAND/Bow_Legendary3
+      icon: {fileID: -6796963911777329354, guid: fc466b7519ae874449cefc8455a24d41, type: 3}
+      grade: 0
+      requiredJob: 0
+    - skinName: RIGHTHAND/Bow_Legendary4
+      icon: {fileID: -4850805328162000092, guid: 18ab2f872095ea448b6b1c9b04830215, type: 3}
+      grade: 0
+      requiredJob: 0
+    - skinName: RIGHTHAND/Bow_Rare1
+      icon: {fileID: 1786564053933825765, guid: aab3104e3f16e384f8591fbe89758721, type: 3}
+      grade: 0
+      requiredJob: 0
+    - skinName: RIGHTHAND/Bow_Rare2
+      icon: {fileID: -745484910835358315, guid: 982870f9d67fb964e8acf5d6242e8deb, type: 3}
+      grade: 0
+      requiredJob: 0
+    - skinName: RIGHTHAND/Bow_Rare3
+      icon: {fileID: 6116308535296087727, guid: 42b14343798e6f944be1e5bb1d9be091, type: 3}
+      grade: 0
+      requiredJob: 0
+    - skinName: RIGHTHAND/Bow_Rare4
+      icon: {fileID: 862103424117937437, guid: 43142c42c6fcd2e43b85d810f781fb67, type: 3}
+      grade: 0
+      requiredJob: 0
+    - skinName: RIGHTHAND/Bow_Uncommon1
+      icon: {fileID: -308098015839040062, guid: b22b53fb19fe6e64a8ce7d3683e0fa3b, type: 3}
+      grade: 0
+      requiredJob: 0
+    - skinName: RIGHTHAND/Bow_Uncommon2
+      icon: {fileID: -3281405833069943908, guid: 7ee1c32aee9b0e049bd478b8a82fe4c3, type: 3}
+      grade: 0
+      requiredJob: 0
+    - skinName: RIGHTHAND/Bow_Uncommon3
+      icon: {fileID: 5835866813743513196, guid: 69ce5ccc69ed1324e80a078e71cd5f9c, type: 3}
+      grade: 0
+      requiredJob: 0
+    - skinName: RIGHTHAND/Bow_Uncommon4
+      icon: {fileID: 864845299955529127, guid: fd16db10ce8440342865bbd255b7ea4c, type: 3}
+      grade: 0
+      requiredJob: 0
+    - skinName: RIGHTHAND/Dagger_Common1
+      icon: {fileID: 3594299277342648623, guid: 17a45842bf7cf3f4da2484d49ada88da, type: 3}
+      grade: 0
+      requiredJob: 0
+    - skinName: RIGHTHAND/Dagger_Common2
+      icon: {fileID: -8951051466864813320, guid: ed88e9bfb98c9584ea0eafdd47b6aad6, type: 3}
+      grade: 0
+      requiredJob: 0
+    - skinName: RIGHTHAND/Dagger_Common3
+      icon: {fileID: 2200667487810566746, guid: a375a78feb0282c4c990f8afa00e06ec, type: 3}
+      grade: 0
+      requiredJob: 0
+    - skinName: RIGHTHAND/Dagger_Common4
+      icon: {fileID: -3197986178809498316, guid: a0f8ed98109fd934db1511ebcdba2b7e, type: 3}
+      grade: 0
+      requiredJob: 0
+    - skinName: RIGHTHAND/Dagger_Epic1
+      icon: {fileID: -1717576650465769176, guid: cb1dd5bb56c630642be3726e637f2e38, type: 3}
+      grade: 0
+      requiredJob: 0
+    - skinName: RIGHTHAND/Dagger_Epic2
+      icon: {fileID: -5887747219096247494, guid: 74f9856ba14b1cc44b1d8e761a2ce73b, type: 3}
+      grade: 0
+      requiredJob: 0
+    - skinName: RIGHTHAND/Dagger_Epic3
+      icon: {fileID: 3777444641324409729, guid: 63df93a3330256c4e8110ba53e2573b8, type: 3}
+      grade: 0
+      requiredJob: 0
+    - skinName: RIGHTHAND/Dagger_Epic4
+      icon: {fileID: 6777537994708376993, guid: 3ae8a5d13707e784d9786868e31d357e, type: 3}
+      grade: 0
+      requiredJob: 0
+    - skinName: RIGHTHAND/Dagger_Legendary1
+      icon: {fileID: 6148196781785349656, guid: 20e51d758b19d704ca3769e1b441a207, type: 3}
+      grade: 0
+      requiredJob: 0
+    - skinName: RIGHTHAND/Dagger_Legendary2
+      icon: {fileID: 1823905926696923531, guid: 40c531a64089a39449d9221cd9c1dc24, type: 3}
+      grade: 0
+      requiredJob: 0
+    - skinName: RIGHTHAND/Dagger_Legendary3
+      icon: {fileID: -8456362024383889465, guid: e9565597d91ab09418ea54856f930fcc, type: 3}
+      grade: 0
+      requiredJob: 0
+    - skinName: RIGHTHAND/Dagger_Legendary4
+      icon: {fileID: 3272500815815186388, guid: 6703b8581048014429410055b61cb474, type: 3}
+      grade: 0
+      requiredJob: 0
+    - skinName: RIGHTHAND/Dagger_Rare1
+      icon: {fileID: 8930808751546043186, guid: e83635fb1ff79b444a7f3a89f40d3c6f, type: 3}
+      grade: 0
+      requiredJob: 0
+    - skinName: RIGHTHAND/Dagger_Rare2
+      icon: {fileID: -2388609206666444034, guid: 040a2548dc174ae4f8b490af2e6784c7, type: 3}
+      grade: 0
+      requiredJob: 0
+    - skinName: RIGHTHAND/Dagger_Rare3
+      icon: {fileID: 156792981056645982, guid: a4d4e1fabc9b44f42912bd0757c0e3b4, type: 3}
+      grade: 0
+      requiredJob: 0
+    - skinName: RIGHTHAND/Dagger_Rare4
+      icon: {fileID: 9122250708216887633, guid: 8c7ce2c039cc9ba4786eecf47902afd0, type: 3}
+      grade: 0
+      requiredJob: 0
+    - skinName: RIGHTHAND/Dagger_Uncommon1
+      icon: {fileID: 6430589110003810322, guid: f03b4fdc915baeb42869c495a9bb93f6, type: 3}
+      grade: 0
+      requiredJob: 0
+    - skinName: RIGHTHAND/Dagger_Uncommon2
+      icon: {fileID: -6779161945741703465, guid: 74296608c3681d7429382196c09ac744, type: 3}
+      grade: 0
+      requiredJob: 0
+    - skinName: RIGHTHAND/Dagger_Uncommon3
+      icon: {fileID: -8624917153698387716, guid: 8bcb705c79ebca249acc623840ff3315, type: 3}
+      grade: 0
+      requiredJob: 0
+    - skinName: RIGHTHAND/Dagger_Uncommon4
+      icon: {fileID: -196820762137844871, guid: 4778fb1f322581d46a7d78ee35140f4b, type: 3}
+      grade: 0
+      requiredJob: 0
+    - skinName: RIGHTHAND/Spear_OneHand_Common1
+      icon: {fileID: -3194738089588909240, guid: 4db4131b6af85a348858ee35a3cb024b, type: 3}
+      grade: 0
+      requiredJob: 0
+    - skinName: RIGHTHAND/Spear_OneHand_Common2
+      icon: {fileID: 5115391360116173826, guid: 9baeb7900d3949749baaaa2b80d725db, type: 3}
+      grade: 0
+      requiredJob: 0
+    - skinName: RIGHTHAND/Spear_OneHand_Common3
+      icon: {fileID: 8052045591354250429, guid: db69ded56a6019b4b8639f6bb92b7708, type: 3}
+      grade: 0
+      requiredJob: 0
+    - skinName: RIGHTHAND/Spear_OneHand_Common4
+      icon: {fileID: 2391173681639847918, guid: 8044c2988079f6a4d82a923254855e14, type: 3}
+      grade: 0
+      requiredJob: 0
+    - skinName: RIGHTHAND/Spear_OneHand_Epic1
+      icon: {fileID: -1506443497576870210, guid: 547a93d1a0ccba84c829d882042ebf2a, type: 3}
+      grade: 0
+      requiredJob: 0
+    - skinName: RIGHTHAND/Spear_OneHand_Epic2
+      icon: {fileID: 3717515963554859338, guid: 2d38cbce12c005c4c9133041566d4754, type: 3}
+      grade: 0
+      requiredJob: 0
+    - skinName: RIGHTHAND/Spear_OneHand_Epic3
+      icon: {fileID: 5017615203574591, guid: efa261a5f9f1f464c8b51e46b8176a7b, type: 3}
+      grade: 0
+      requiredJob: 0
+    - skinName: RIGHTHAND/Spear_OneHand_Epic4
+      icon: {fileID: -948573648134903914, guid: 78e07f92eafe5884a9ea0eea33fbba62, type: 3}
+      grade: 0
+      requiredJob: 0
+    - skinName: RIGHTHAND/Spear_OneHand_Legendary1
+      icon: {fileID: 6102210184378419870, guid: 89c0bbb1b0d23f84f859df0feee0bb8f, type: 3}
+      grade: 0
+      requiredJob: 0
+    - skinName: RIGHTHAND/Spear_OneHand_Legendary2
+      icon: {fileID: 7562652521527467383, guid: 079eaa2a819bab743a3ea70a02f38f0f, type: 3}
+      grade: 0
+      requiredJob: 0
+    - skinName: RIGHTHAND/Spear_OneHand_Legendary3
+      icon: {fileID: -4536420752995919244, guid: cdafd9331cf2512468f21c66065f383a, type: 3}
+      grade: 0
+      requiredJob: 0
+    - skinName: RIGHTHAND/Spear_OneHand_Legendary4
+      icon: {fileID: -3562193058541042007, guid: b77d8f6e7990be6448cbb5278cd50fb2, type: 3}
+      grade: 0
+      requiredJob: 0
+    - skinName: RIGHTHAND/Spear_OneHand_Rare1
+      icon: {fileID: -354039765177243377, guid: 66920734e27a33f44bc51356270ee6eb, type: 3}
+      grade: 0
+      requiredJob: 0
+    - skinName: RIGHTHAND/Spear_OneHand_Rare2
+      icon: {fileID: 2504221503212685999, guid: 9e4c5372bb56fba4bb023881a294257d, type: 3}
+      grade: 0
+      requiredJob: 0
+    - skinName: RIGHTHAND/Spear_OneHand_Rare3
+      icon: {fileID: -3029814360837927787, guid: e34fad97d61277749bc695eb33233c14, type: 3}
+      grade: 0
+      requiredJob: 0
+    - skinName: RIGHTHAND/Spear_OneHand_Rare4
+      icon: {fileID: 8669386235096924371, guid: 502f0a17c455c4044b21fe5607f261ce, type: 3}
+      grade: 0
+      requiredJob: 0
+    - skinName: RIGHTHAND/Spear_OneHand_Uncommon1
+      icon: {fileID: -6997496332691703806, guid: 9e924ebb36ffb5042b1e2f9ccee2811d, type: 3}
+      grade: 0
+      requiredJob: 0
+    - skinName: RIGHTHAND/Spear_OneHand_Uncommon2
+      icon: {fileID: -1424722816213155579, guid: c9f1d02068a03614e976f7f760b0adf4, type: 3}
+      grade: 0
+      requiredJob: 0
+    - skinName: RIGHTHAND/Spear_OneHand_Uncommon3
+      icon: {fileID: 8637383175873616796, guid: b2e5760516ced2f4784ebd9d4d64f147, type: 3}
+      grade: 0
+      requiredJob: 0
+    - skinName: RIGHTHAND/Spear_OneHand_Uncommon4
+      icon: {fileID: 47293367518196394, guid: d341aa393bb040e45ac866e0ab163fa8, type: 3}
+      grade: 0
+      requiredJob: 0
+    - skinName: RIGHTHAND/Spear_TwoHand_Common1
+      icon: {fileID: 2927351938252935530, guid: 750f9c2e6fc1c2040856f79057e53a73, type: 3}
+      grade: 0
+      requiredJob: 0
+    - skinName: RIGHTHAND/Spear_TwoHand_Common2
+      icon: {fileID: -7649449720716367190, guid: fa1a00c7a55a59446a6195e60e263590, type: 3}
+      grade: 0
+      requiredJob: 0
+    - skinName: RIGHTHAND/Spear_TwoHand_Common3
+      icon: {fileID: 1481873872118406460, guid: 3293d6898c23f5a4c90d99a56bb99b2e, type: 3}
+      grade: 0
+      requiredJob: 0
+    - skinName: RIGHTHAND/Spear_TwoHand_Common4
+      icon: {fileID: 2773164889105876181, guid: 1fb16ebfc41d2c5488431201c2c08255, type: 3}
+      grade: 0
+      requiredJob: 0
+    - skinName: RIGHTHAND/Spear_TwoHand_Epic1
+      icon: {fileID: 857354008689339295, guid: 54233a9b24fe88e4183cc67227724a99, type: 3}
+      grade: 0
+      requiredJob: 0
+    - skinName: RIGHTHAND/Spear_TwoHand_Epic2
+      icon: {fileID: -6027195877422157069, guid: 34e36f6d7d22afa42a309bf2c584977b, type: 3}
+      grade: 0
+      requiredJob: 0
+    - skinName: RIGHTHAND/Spear_TwoHand_Epic3
+      icon: {fileID: 6966443779918622053, guid: 8b98bce990fe0054d864d5543487b24b, type: 3}
+      grade: 0
+      requiredJob: 0
+    - skinName: RIGHTHAND/Spear_TwoHand_Epic4
+      icon: {fileID: -1227603222188782472, guid: d982f8101cbc52d4fbf0511abb3736b3, type: 3}
+      grade: 0
+      requiredJob: 0
+    - skinName: RIGHTHAND/Spear_TwoHand_Legendary1
+      icon: {fileID: 2271738632356096073, guid: 084094e44a10af24584b4b62cc9d62bf, type: 3}
+      grade: 0
+      requiredJob: 0
+    - skinName: RIGHTHAND/Spear_TwoHand_Legendary2
+      icon: {fileID: -1757030063560047565, guid: 96788450aa67cee4ca3d98b4f3c59b2c, type: 3}
+      grade: 0
+      requiredJob: 0
+    - skinName: RIGHTHAND/Spear_TwoHand_Legendary3
+      icon: {fileID: -1263475693977421747, guid: a125810285c87a74c8e152d3dfb85521, type: 3}
+      grade: 0
+      requiredJob: 0
+    - skinName: RIGHTHAND/Spear_TwoHand_Legendary4
+      icon: {fileID: -7898658186391384163, guid: 1447bf259f374f946a110812a648af20, type: 3}
+      grade: 0
+      requiredJob: 0
+    - skinName: RIGHTHAND/Spear_TwoHand_Rare1
+      icon: {fileID: 4310818843129928621, guid: f3356467f3a95bb4ebc37b8c23edfcdd, type: 3}
+      grade: 0
+      requiredJob: 0
+    - skinName: RIGHTHAND/Spear_TwoHand_Rare2
+      icon: {fileID: -411839559237877790, guid: e2500b5f4c0fa5a4c8c1b569380b1958, type: 3}
+      grade: 0
+      requiredJob: 0
+    - skinName: RIGHTHAND/Spear_TwoHand_Rare3
+      icon: {fileID: -8052784008217638182, guid: d425162cef3e76340b84fb49d94cf37f, type: 3}
+      grade: 0
+      requiredJob: 0
+    - skinName: RIGHTHAND/Spear_TwoHand_Rare4
+      icon: {fileID: -1908870131229198850, guid: a9fc6b34ee5bca04592cf18eb39cd226, type: 3}
+      grade: 0
+      requiredJob: 0
+    - skinName: RIGHTHAND/Spear_TwoHand_Uncommon1
+      icon: {fileID: -1753550303936950399, guid: 1fa55fbd105f37b47ba94a3005658cc0, type: 3}
+      grade: 0
+      requiredJob: 0
+    - skinName: RIGHTHAND/Spear_TwoHand_Uncommon2
+      icon: {fileID: -1256030775808720024, guid: 025b5548e2425e84c9dcab5cf537c111, type: 3}
+      grade: 0
+      requiredJob: 0
+    - skinName: RIGHTHAND/Spear_TwoHand_Uncommon3
+      icon: {fileID: -5792830272265381978, guid: 9a7f638790a2af3409e54e7da88d626e, type: 3}
+      grade: 0
+      requiredJob: 0
+    - skinName: RIGHTHAND/Spear_TwoHand_Uncommon4
+      icon: {fileID: -8793597729126986970, guid: 78e03f4ddeed7444d888f4b598a3c921, type: 3}
+      grade: 0
+      requiredJob: 0
+    - skinName: RIGHTHAND/Sword_OneHand_Common1
+      icon: {fileID: -1068869059935836558, guid: 71aef222396722a4582e9037796f1026, type: 3}
+      grade: 0
+      requiredJob: 0
+    - skinName: RIGHTHAND/Sword_OneHand_Common2
+      icon: {fileID: 8441130672725324631, guid: 7841adfe630735f42909214bca898054, type: 3}
+      grade: 0
+      requiredJob: 0
+    - skinName: RIGHTHAND/Sword_OneHand_Common3
+      icon: {fileID: -8672489914863415389, guid: 9d1ba80ec5c983f40b751c2ae2cd50cc, type: 3}
+      grade: 0
+      requiredJob: 0
+    - skinName: RIGHTHAND/Sword_OneHand_Common4
+      icon: {fileID: 3026753934979168973, guid: 8c4e3ee08190d3a4a91adc992df6cbc4, type: 3}
+      grade: 0
+      requiredJob: 0
+    - skinName: RIGHTHAND/Sword_OneHand_Epic1
+      icon: {fileID: 1318225977010673064, guid: bc3d7b6c0bc126744aa286b20b7475b1, type: 3}
+      grade: 0
+      requiredJob: 0
+    - skinName: RIGHTHAND/Sword_OneHand_Epic2
+      icon: {fileID: -461460105720508548, guid: 9852220d4a0f2474da23cdccdda6d90d, type: 3}
+      grade: 0
+      requiredJob: 0
+    - skinName: RIGHTHAND/Sword_OneHand_Epic3
+      icon: {fileID: 3986991643998512711, guid: a9b615d585c48114183c3558c7efc59b, type: 3}
+      grade: 0
+      requiredJob: 0
+    - skinName: RIGHTHAND/Sword_OneHand_Epic4
+      icon: {fileID: 5816505978483572896, guid: dd7238f9060a87b4598e816013ff4472, type: 3}
+      grade: 0
+      requiredJob: 0
+    - skinName: RIGHTHAND/Sword_OneHand_Legendary1
+      icon: {fileID: -620489367708747434, guid: d8851feba79b5f8439d13c0d01682ab5, type: 3}
+      grade: 0
+      requiredJob: 0
+    - skinName: RIGHTHAND/Sword_OneHand_Legendary2
+      icon: {fileID: 864726803319999089, guid: 738c1d84758e4d444a6057729e126287, type: 3}
+      grade: 0
+      requiredJob: 0
+    - skinName: RIGHTHAND/Sword_OneHand_Legendary3
+      icon: {fileID: 7393175437348946588, guid: 5e60d66a172d7084186b4cb6b71ed41a, type: 3}
+      grade: 0
+      requiredJob: 0
+    - skinName: RIGHTHAND/Sword_OneHand_Legendary4
+      icon: {fileID: 8296421222531299997, guid: cb37faef5235da746a5988be3041e72b, type: 3}
+      grade: 0
+      requiredJob: 0
+    - skinName: RIGHTHAND/Sword_OneHand_Rare1
+      icon: {fileID: 5590874538245219269, guid: 894b9a53f33be73498d340d5d53bb701, type: 3}
+      grade: 0
+      requiredJob: 0
+    - skinName: RIGHTHAND/Sword_OneHand_Rare2
+      icon: {fileID: -8091122426413156895, guid: 88d8a2d8a140e174794624dd24f82fb2, type: 3}
+      grade: 0
+      requiredJob: 0
+    - skinName: RIGHTHAND/Sword_OneHand_Rare3
+      icon: {fileID: 3851237737194252106, guid: 021f6b3813e00ad4a8708d3afdbc8483, type: 3}
+      grade: 0
+      requiredJob: 0
+    - skinName: RIGHTHAND/Sword_OneHand_Rare4
+      icon: {fileID: -1844869352425570848, guid: c65562a4b143eaf42b99e1cc029456b6, type: 3}
+      grade: 0
+      requiredJob: 0
+    - skinName: RIGHTHAND/Sword_OneHand_Uncommon1
+      icon: {fileID: 1196665409509384182, guid: 5a40489f7c6d5f948b29a18808a6858f, type: 3}
+      grade: 0
+      requiredJob: 0
+    - skinName: RIGHTHAND/Sword_OneHand_Uncommon2
+      icon: {fileID: -7358190630581190625, guid: 0511214422ad30741b2a6dd1916e783d, type: 3}
+      grade: 0
+      requiredJob: 0
+    - skinName: RIGHTHAND/Sword_OneHand_Uncommon3
+      icon: {fileID: -6570954365184237708, guid: de52a5b804ba8394b9cafe0e025fd692, type: 3}
+      grade: 0
+      requiredJob: 0
+    - skinName: RIGHTHAND/Sword_OneHand_Uncommon4
+      icon: {fileID: -4132878802596111350, guid: 0cdf408a4bfc20b44ac28b28a1d17948, type: 3}
+      grade: 0
+      requiredJob: 0
+    - skinName: RIGHTHAND/Sword_TwoHand_Common1
+      icon: {fileID: 3164151451348199642, guid: 7ab28e8090f888941834f000a143a94d, type: 3}
+      grade: 0
+      requiredJob: 0
+    - skinName: RIGHTHAND/Sword_TwoHand_Common2
+      icon: {fileID: 3838120443293817341, guid: 729873c06217b5c48bdb6c612cdbe902, type: 3}
+      grade: 0
+      requiredJob: 0
+    - skinName: RIGHTHAND/Sword_TwoHand_Common3
+      icon: {fileID: 1311107120228296315, guid: c970802e03479de44b271e1b1d5d48af, type: 3}
+      grade: 0
+      requiredJob: 0
+    - skinName: RIGHTHAND/Sword_TwoHand_Common4
+      icon: {fileID: 2274888130653172419, guid: d28a1d84f0759e54bab93b889c1fb74d, type: 3}
+      grade: 0
+      requiredJob: 0
+    - skinName: RIGHTHAND/Sword_TwoHand_Epic1
+      icon: {fileID: 7317707074173004036, guid: b78613dee54962d4abb0d36ada6a6f55, type: 3}
+      grade: 0
+      requiredJob: 0
+    - skinName: RIGHTHAND/Sword_TwoHand_Epic2
+      icon: {fileID: -8101872870753825670, guid: 7294516dce44d93409e2d2642f7a4393, type: 3}
+      grade: 0
+      requiredJob: 0
+    - skinName: RIGHTHAND/Sword_TwoHand_Epic3
+      icon: {fileID: 8646193392456584089, guid: 62e713cdf06efd34394f8f22e2661e50, type: 3}
+      grade: 0
+      requiredJob: 0
+    - skinName: RIGHTHAND/Sword_TwoHand_Epic4
+      icon: {fileID: -5042261313035114832, guid: 1291c4fe5ff224648b2f5df4745b19c6, type: 3}
+      grade: 0
+      requiredJob: 0
+    - skinName: RIGHTHAND/Sword_TwoHand_Legendary1
+      icon: {fileID: -8847344608970898491, guid: 05522906641588b40a88703f476f5c08, type: 3}
+      grade: 0
+      requiredJob: 0
+    - skinName: RIGHTHAND/Sword_TwoHand_Legendary2
+      icon: {fileID: 5261538609297586630, guid: 39cc4499882e1b6429f2ec01e5c7c65b, type: 3}
+      grade: 0
+      requiredJob: 0
+    - skinName: RIGHTHAND/Sword_TwoHand_Legendary3
+      icon: {fileID: -219931136621143977, guid: 4daf35c371ea33a4ea352509041b5dbd, type: 3}
+      grade: 0
+      requiredJob: 0
+    - skinName: RIGHTHAND/Sword_TwoHand_Legendary4
+      icon: {fileID: -8670440231974177178, guid: 00de68e3a67bdea439a86dc44059bb8b, type: 3}
+      grade: 0
+      requiredJob: 0
+    - skinName: RIGHTHAND/Sword_TwoHand_Rare1
+      icon: {fileID: 8924672546267642418, guid: f06f86cf513a6c143b832be5ddd38849, type: 3}
+      grade: 0
+      requiredJob: 0
+    - skinName: RIGHTHAND/Sword_TwoHand_Rare2
+      icon: {fileID: -8235277582618664568, guid: ec33d9f996fed6e42bcb2a244f115009, type: 3}
+      grade: 0
+      requiredJob: 0
+    - skinName: RIGHTHAND/Sword_TwoHand_Rare3
+      icon: {fileID: -1317431143944398053, guid: 2d97dd04917ed874f99dda7df58bed62, type: 3}
+      grade: 0
+      requiredJob: 0
+    - skinName: RIGHTHAND/Sword_TwoHand_Rare4
+      icon: {fileID: -7850605710626876761, guid: 073d20b9046521244a68acc72c67074b, type: 3}
+      grade: 0
+      requiredJob: 0
+    - skinName: RIGHTHAND/Sword_TwoHand_Uncommon1
+      icon: {fileID: -4638249660744721794, guid: 46b26df42a8d22a43824ee602e5846f1, type: 3}
+      grade: 0
+      requiredJob: 0
+    - skinName: RIGHTHAND/Sword_TwoHand_Uncommon2
+      icon: {fileID: -8103358670741274029, guid: 0d3d0e8776d934843869f06f0381b4ac, type: 3}
+      grade: 0
+      requiredJob: 0
+    - skinName: RIGHTHAND/Sword_TwoHand_Uncommon3
+      icon: {fileID: 4889156562681006197, guid: 634a2463b3de9f447bdef80cee1344a4, type: 3}
+      grade: 0
+      requiredJob: 0
+    - skinName: RIGHTHAND/Sword_TwoHand_Uncommon4
+      icon: {fileID: -3289358779331383210, guid: 02aab4a7e9f59f245bb093468338f38b, type: 3}
+      grade: 0
+      requiredJob: 0
+    currentIndex: 1
+    availableSkins:
+    - RIGHTHAND/Bow_Common1
+    - RIGHTHAND/Bow_Common2
+    - RIGHTHAND/Bow_Common3
+    - RIGHTHAND/Bow_Common4
+    - RIGHTHAND/Bow_Epic1
+    - RIGHTHAND/Bow_Epic2
+    - RIGHTHAND/Bow_Epic3
+    - RIGHTHAND/Bow_Epic4
+    - RIGHTHAND/Bow_Legendary1
+    - RIGHTHAND/Bow_Legendary2
+    - RIGHTHAND/Bow_Legendary3
+    - RIGHTHAND/Bow_Legendary4
+    - RIGHTHAND/Bow_Rare1
+    - RIGHTHAND/Bow_Rare2
+    - RIGHTHAND/Bow_Rare3
+    - RIGHTHAND/Bow_Rare4
+    - RIGHTHAND/Bow_Uncommon1
+    - RIGHTHAND/Bow_Uncommon2
+    - RIGHTHAND/Bow_Uncommon3
+    - RIGHTHAND/Bow_Uncommon4
+    - RIGHTHAND/Dagger_Common1
+    - RIGHTHAND/Dagger_Common2
+    - RIGHTHAND/Dagger_Common3
+    - RIGHTHAND/Dagger_Common4
+    - RIGHTHAND/Dagger_Epic1
+    - RIGHTHAND/Dagger_Epic2
+    - RIGHTHAND/Dagger_Epic3
+    - RIGHTHAND/Dagger_Epic4
+    - RIGHTHAND/Dagger_Legendary1
+    - RIGHTHAND/Dagger_Legendary2
+    - RIGHTHAND/Dagger_Legendary3
+    - RIGHTHAND/Dagger_Legendary4
+    - RIGHTHAND/Dagger_Rare1
+    - RIGHTHAND/Dagger_Rare2
+    - RIGHTHAND/Dagger_Rare3
+    - RIGHTHAND/Dagger_Rare4
+    - RIGHTHAND/Dagger_Uncommon1
+    - RIGHTHAND/Dagger_Uncommon2
+    - RIGHTHAND/Dagger_Uncommon3
+    - RIGHTHAND/Dagger_Uncommon4
+    - RIGHTHAND/Spear_OneHand_Common1
+    - RIGHTHAND/Spear_OneHand_Common2
+    - RIGHTHAND/Spear_OneHand_Common3
+    - RIGHTHAND/Spear_OneHand_Common4
+    - RIGHTHAND/Spear_OneHand_Epic1
+    - RIGHTHAND/Spear_OneHand_Epic2
+    - RIGHTHAND/Spear_OneHand_Epic3
+    - RIGHTHAND/Spear_OneHand_Epic4
+    - RIGHTHAND/Spear_OneHand_Legendary1
+    - RIGHTHAND/Spear_OneHand_Legendary2
+    - RIGHTHAND/Spear_OneHand_Legendary3
+    - RIGHTHAND/Spear_OneHand_Legendary4
+    - RIGHTHAND/Spear_OneHand_Rare1
+    - RIGHTHAND/Spear_OneHand_Rare2
+    - RIGHTHAND/Spear_OneHand_Rare3
+    - RIGHTHAND/Spear_OneHand_Rare4
+    - RIGHTHAND/Spear_OneHand_Uncommon1
+    - RIGHTHAND/Spear_OneHand_Uncommon2
+    - RIGHTHAND/Spear_OneHand_Uncommon3
+    - RIGHTHAND/Spear_OneHand_Uncommon4
+    - RIGHTHAND/Spear_TwoHand_Common1
+    - RIGHTHAND/Spear_TwoHand_Common2
+    - RIGHTHAND/Spear_TwoHand_Common3
+    - RIGHTHAND/Spear_TwoHand_Common4
+    - RIGHTHAND/Spear_TwoHand_Epic1
+    - RIGHTHAND/Spear_TwoHand_Epic2
+    - RIGHTHAND/Spear_TwoHand_Epic3
+    - RIGHTHAND/Spear_TwoHand_Epic4
+    - RIGHTHAND/Spear_TwoHand_Legendary1
+    - RIGHTHAND/Spear_TwoHand_Legendary2
+    - RIGHTHAND/Spear_TwoHand_Legendary3
+    - RIGHTHAND/Spear_TwoHand_Legendary4
+    - RIGHTHAND/Spear_TwoHand_Rare1
+    - RIGHTHAND/Spear_TwoHand_Rare2
+    - RIGHTHAND/Spear_TwoHand_Rare3
+    - RIGHTHAND/Spear_TwoHand_Rare4
+    - RIGHTHAND/Spear_TwoHand_Uncommon1
+    - RIGHTHAND/Spear_TwoHand_Uncommon2
+    - RIGHTHAND/Spear_TwoHand_Uncommon3
+    - RIGHTHAND/Spear_TwoHand_Uncommon4
+    - RIGHTHAND/Sword_OneHand_Common1
+    - RIGHTHAND/Sword_OneHand_Common2
+    - RIGHTHAND/Sword_OneHand_Common3
+    - RIGHTHAND/Sword_OneHand_Common4
+    - RIGHTHAND/Sword_OneHand_Epic1
+    - RIGHTHAND/Sword_OneHand_Epic2
+    - RIGHTHAND/Sword_OneHand_Epic3
+    - RIGHTHAND/Sword_OneHand_Epic4
+    - RIGHTHAND/Sword_OneHand_Legendary1
+    - RIGHTHAND/Sword_OneHand_Legendary2
+    - RIGHTHAND/Sword_OneHand_Legendary3
+    - RIGHTHAND/Sword_OneHand_Legendary4
+    - RIGHTHAND/Sword_OneHand_Rare1
+    - RIGHTHAND/Sword_OneHand_Rare2
+    - RIGHTHAND/Sword_OneHand_Rare3
+    - RIGHTHAND/Sword_OneHand_Rare4
+    - RIGHTHAND/Sword_OneHand_Uncommon1
+    - RIGHTHAND/Sword_OneHand_Uncommon2
+    - RIGHTHAND/Sword_OneHand_Uncommon3
+    - RIGHTHAND/Sword_OneHand_Uncommon4
+    - RIGHTHAND/Sword_TwoHand_Common1
+    - RIGHTHAND/Sword_TwoHand_Common2
+    - RIGHTHAND/Sword_TwoHand_Common3
+    - RIGHTHAND/Sword_TwoHand_Common4
+    - RIGHTHAND/Sword_TwoHand_Epic1
+    - RIGHTHAND/Sword_TwoHand_Epic2
+    - RIGHTHAND/Sword_TwoHand_Epic3
+    - RIGHTHAND/Sword_TwoHand_Epic4
+    - RIGHTHAND/Sword_TwoHand_Legendary1
+    - RIGHTHAND/Sword_TwoHand_Legendary2
+    - RIGHTHAND/Sword_TwoHand_Legendary3
+    - RIGHTHAND/Sword_TwoHand_Legendary4
+    - RIGHTHAND/Sword_TwoHand_Rare1
+    - RIGHTHAND/Sword_TwoHand_Rare2
+    - RIGHTHAND/Sword_TwoHand_Rare3
+    - RIGHTHAND/Sword_TwoHand_Rare4
+    - RIGHTHAND/Sword_TwoHand_Uncommon1
+    - RIGHTHAND/Sword_TwoHand_Uncommon2
+    - RIGHTHAND/Sword_TwoHand_Uncommon3
+    - RIGHTHAND/Sword_TwoHand_Uncommon4
+  - categoryName: lefthand
+    skinPrefix: LEFTHAND/
+    manualIcons:
+    - skinName: LEFTHAND/Dagger_Common1
+      icon: {fileID: 0}
+      grade: 0
+      requiredJob: 0
+    - skinName: LEFTHAND/Dagger_Common2
+      icon: {fileID: 0}
+      grade: 0
+      requiredJob: 0
+    - skinName: LEFTHAND/Dagger_Common3
+      icon: {fileID: 0}
+      grade: 0
+      requiredJob: 0
+    - skinName: LEFTHAND/Dagger_Common4
+      icon: {fileID: 0}
+      grade: 0
+      requiredJob: 0
+    - skinName: LEFTHAND/Dagger_Epic1
+      icon: {fileID: 0}
+      grade: 0
+      requiredJob: 0
+    - skinName: LEFTHAND/Dagger_Epic2
+      icon: {fileID: 0}
+      grade: 0
+      requiredJob: 0
+    - skinName: LEFTHAND/Dagger_Epic3
+      icon: {fileID: 0}
+      grade: 0
+      requiredJob: 0
+    - skinName: LEFTHAND/Dagger_Epic4
+      icon: {fileID: 0}
+      grade: 0
+      requiredJob: 0
+    - skinName: LEFTHAND/Dagger_Legendary1
+      icon: {fileID: 0}
+      grade: 0
+      requiredJob: 0
+    - skinName: LEFTHAND/Dagger_Legendary2
+      icon: {fileID: 0}
+      grade: 0
+      requiredJob: 0
+    - skinName: LEFTHAND/Dagger_Legendary3
+      icon: {fileID: 0}
+      grade: 0
+      requiredJob: 0
+    - skinName: LEFTHAND/Dagger_Legendary4
+      icon: {fileID: 0}
+      grade: 0
+      requiredJob: 0
+    - skinName: LEFTHAND/Dagger_Rare1
+      icon: {fileID: 0}
+      grade: 0
+      requiredJob: 0
+    - skinName: LEFTHAND/Dagger_Rare2
+      icon: {fileID: 0}
+      grade: 0
+      requiredJob: 0
+    - skinName: LEFTHAND/Dagger_Rare3
+      icon: {fileID: 0}
+      grade: 0
+      requiredJob: 0
+    - skinName: LEFTHAND/Dagger_Rare4
+      icon: {fileID: 0}
+      grade: 0
+      requiredJob: 0
+    - skinName: LEFTHAND/Dagger_Uncommon1
+      icon: {fileID: 0}
+      grade: 0
+      requiredJob: 0
+    - skinName: LEFTHAND/Dagger_Uncommon2
+      icon: {fileID: 0}
+      grade: 0
+      requiredJob: 0
+    - skinName: LEFTHAND/Dagger_Uncommon3
+      icon: {fileID: 0}
+      grade: 0
+      requiredJob: 0
+    - skinName: LEFTHAND/Dagger_Uncommon4
+      icon: {fileID: 0}
+      grade: 0
+      requiredJob: 0
+    - skinName: LEFTHAND/Shield_Large_Common1
+      icon: {fileID: 0}
+      grade: 0
+      requiredJob: 0
+    - skinName: LEFTHAND/Shield_Large_Common2
+      icon: {fileID: 0}
+      grade: 0
+      requiredJob: 0
+    - skinName: LEFTHAND/Shield_Large_Common3
+      icon: {fileID: 0}
+      grade: 0
+      requiredJob: 0
+    - skinName: LEFTHAND/Shield_Large_Epic1
+      icon: {fileID: 0}
+      grade: 0
+      requiredJob: 0
+    - skinName: LEFTHAND/Shield_Large_Epic2
+      icon: {fileID: -6390901520940633303, guid: 0499dc11fc042764f891053de442cc9b, type: 3}
+      grade: 0
+      requiredJob: 0
+    - skinName: LEFTHAND/Shield_Large_Epic3
+      icon: {fileID: 5288310625242654030, guid: e96ba0aa8c4fa2a47abe75a64749b8cf, type: 3}
+      grade: 0
+      requiredJob: 0
+    - skinName: LEFTHAND/Shield_Large_Legendary1
+      icon: {fileID: -3582716915168184837, guid: d1925381b15d6ee40aacb1bf902fca18, type: 3}
+      grade: 0
+      requiredJob: 0
+    - skinName: LEFTHAND/Shield_Large_Legendary2
+      icon: {fileID: -6134237832639688372, guid: 5510ed11c33e26b4695b0a341e5dfe64, type: 3}
+      grade: 0
+      requiredJob: 0
+    - skinName: LEFTHAND/Shield_Large_Legendary3
+      icon: {fileID: -8252321652312665184, guid: e49d2788f1e05254d98b2f828e20ade0, type: 3}
+      grade: 0
+      requiredJob: 0
+    - skinName: LEFTHAND/Shield_Large_Rare1
+      icon: {fileID: -6452040863899936683, guid: a37a4d728dd28b54fbaae77dd7b67e55, type: 3}
+      grade: 0
+      requiredJob: 0
+    - skinName: LEFTHAND/Shield_Large_Rare2
+      icon: {fileID: -4721966887787934447, guid: f07eb5730dd0053458a12a2130bc0d1f, type: 3}
+      grade: 0
+      requiredJob: 0
+    - skinName: LEFTHAND/Shield_Large_Rare3
+      icon: {fileID: 2614841414149911758, guid: 5acf3250303cf804896cab23fc85ca03, type: 3}
+      grade: 0
+      requiredJob: 0
+    - skinName: LEFTHAND/Shield_Large_Uncommon1
+      icon: {fileID: -8108506346048571635, guid: fc89da7eb00e9fd4a8fbe5f14f396ea0, type: 3}
+      grade: 0
+      requiredJob: 0
+    - skinName: LEFTHAND/Shield_Large_Uncommon2
+      icon: {fileID: -4834318852911641146, guid: 6ab0c9c05e8f5ea4db99df76961eac4f, type: 3}
+      grade: 0
+      requiredJob: 0
+    - skinName: LEFTHAND/Shield_Large_Uncommon3
+      icon: {fileID: -4786709570700809183, guid: 87b2b6fbe2293c142a072d0c930541a6, type: 3}
+      grade: 0
+      requiredJob: 0
+    - skinName: LEFTHAND/Shield_Small_Common1
+      icon: {fileID: 689557453068299075, guid: ee4b261b2d3353d4c80e86acaab9f49f, type: 3}
+      grade: 0
+      requiredJob: 0
+    - skinName: LEFTHAND/Shield_Small_Common2
+      icon: {fileID: -2370880815559668632, guid: 26aad2f4802b8ec4493c783b358afd2b, type: 3}
+      grade: 0
+      requiredJob: 0
+    - skinName: LEFTHAND/Shield_Small_Common3
+      icon: {fileID: 2442292615406185078, guid: 17e23ad8918550042af44571cc2aad82, type: 3}
+      grade: 0
+      requiredJob: 0
+    - skinName: LEFTHAND/Shield_Small_Epic1
+      icon: {fileID: -1230770367964457469, guid: 473fc54cb1df6d84e961900ec316927e, type: 3}
+      grade: 0
+      requiredJob: 0
+    - skinName: LEFTHAND/Shield_Small_Epic2
+      icon: {fileID: -6139669851194485345, guid: b226f8d3f8859b84e9286e2f1777515d, type: 3}
+      grade: 0
+      requiredJob: 0
+    - skinName: LEFTHAND/Shield_Small_Epic3
+      icon: {fileID: 1892226603050499911, guid: d3b312d2ee878a84fadff98cde935660, type: 3}
+      grade: 0
+      requiredJob: 0
+    - skinName: LEFTHAND/Shield_Small_Legendary1
+      icon: {fileID: 3350478910620882345, guid: b79c685785f545e4f9e2ecf31cfb28ba, type: 3}
+      grade: 0
+      requiredJob: 0
+    - skinName: LEFTHAND/Shield_Small_Legendary2
+      icon: {fileID: -7658450029069969690, guid: 63d0593face3a254cbba6749fe63437c, type: 3}
+      grade: 0
+      requiredJob: 0
+    - skinName: LEFTHAND/Shield_Small_Legendary3
+      icon: {fileID: -1240427862454391675, guid: 70e29c6667665474b804c2e1bb40e14d, type: 3}
+      grade: 0
+      requiredJob: 0
+    - skinName: LEFTHAND/Shield_Small_Rare1
+      icon: {fileID: -5882742027627019379, guid: 4e9f8dfbe17e9fc4caad79d24979b055, type: 3}
+      grade: 0
+      requiredJob: 0
+    - skinName: LEFTHAND/Shield_Small_Rare2
+      icon: {fileID: 1510303336226625546, guid: d8332b623d362a04c90224281dc66176, type: 3}
+      grade: 0
+      requiredJob: 0
+    - skinName: LEFTHAND/Shield_Small_Rare3
+      icon: {fileID: 3328938276119761045, guid: f702f8bcbb745da48b9ae94072fbf8a4, type: 3}
+      grade: 0
+      requiredJob: 0
+    - skinName: LEFTHAND/Shield_Small_Uncommon1
+      icon: {fileID: -5258960627776361084, guid: d3c3cb4f4185a064aba771c6d9449f62, type: 3}
+      grade: 0
+      requiredJob: 0
+    - skinName: LEFTHAND/Shield_Small_Uncommon2
+      icon: {fileID: -6258840851488859566, guid: 5916fdad4524b52479f516aea1473718, type: 3}
+      grade: 0
+      requiredJob: 0
+    - skinName: LEFTHAND/Shield_Small_Uncommon3
+      icon: {fileID: -6643034744417623096, guid: d8475327980cd2146acd5b45e017f3e4, type: 3}
+      grade: 0
+      requiredJob: 0
+    - skinName: LEFTHAND/Spear_OneHand_Common1
+      icon: {fileID: 0}
+      grade: 0
+      requiredJob: 0
+    - skinName: LEFTHAND/Spear_OneHand_Common2
+      icon: {fileID: 0}
+      grade: 0
+      requiredJob: 0
+    - skinName: LEFTHAND/Spear_OneHand_Common3
+      icon: {fileID: 0}
+      grade: 0
+      requiredJob: 0
+    - skinName: LEFTHAND/Spear_OneHand_Common4
+      icon: {fileID: 0}
+      grade: 0
+      requiredJob: 0
+    - skinName: LEFTHAND/Spear_OneHand_Epic1
+      icon: {fileID: 0}
+      grade: 0
+      requiredJob: 0
+    - skinName: LEFTHAND/Spear_OneHand_Epic2
+      icon: {fileID: 0}
+      grade: 0
+      requiredJob: 0
+    - skinName: LEFTHAND/Spear_OneHand_Epic3
+      icon: {fileID: 0}
+      grade: 0
+      requiredJob: 0
+    - skinName: LEFTHAND/Spear_OneHand_Epic4
+      icon: {fileID: 0}
+      grade: 0
+      requiredJob: 0
+    - skinName: LEFTHAND/Spear_OneHand_Legendary1
+      icon: {fileID: 0}
+      grade: 0
+      requiredJob: 0
+    - skinName: LEFTHAND/Spear_OneHand_Legendary2
+      icon: {fileID: 0}
+      grade: 0
+      requiredJob: 0
+    - skinName: LEFTHAND/Spear_OneHand_Legendary3
+      icon: {fileID: 0}
+      grade: 0
+      requiredJob: 0
+    - skinName: LEFTHAND/Spear_OneHand_Legendary4
+      icon: {fileID: 0}
+      grade: 0
+      requiredJob: 0
+    - skinName: LEFTHAND/Spear_OneHand_Rare1
+      icon: {fileID: 0}
+      grade: 0
+      requiredJob: 0
+    - skinName: LEFTHAND/Spear_OneHand_Rare2
+      icon: {fileID: 0}
+      grade: 0
+      requiredJob: 0
+    - skinName: LEFTHAND/Spear_OneHand_Rare3
+      icon: {fileID: 0}
+      grade: 0
+      requiredJob: 0
+    - skinName: LEFTHAND/Spear_OneHand_Rare4
+      icon: {fileID: 0}
+      grade: 0
+      requiredJob: 0
+    - skinName: LEFTHAND/Spear_OneHand_Uncommon1
+      icon: {fileID: 0}
+      grade: 0
+      requiredJob: 0
+    - skinName: LEFTHAND/Spear_OneHand_Uncommon2
+      icon: {fileID: 0}
+      grade: 0
+      requiredJob: 0
+    - skinName: LEFTHAND/Spear_OneHand_Uncommon3
+      icon: {fileID: 0}
+      grade: 0
+      requiredJob: 0
+    - skinName: LEFTHAND/Spear_OneHand_Uncommon4
+      icon: {fileID: 0}
+      grade: 0
+      requiredJob: 0
+    - skinName: LEFTHAND/Sword_OneHand_Common1
+      icon: {fileID: 0}
+      grade: 0
+      requiredJob: 0
+    - skinName: LEFTHAND/Sword_OneHand_Common2
+      icon: {fileID: 0}
+      grade: 0
+      requiredJob: 0
+    - skinName: LEFTHAND/Sword_OneHand_Common3
+      icon: {fileID: 0}
+      grade: 0
+      requiredJob: 0
+    - skinName: LEFTHAND/Sword_OneHand_Common4
+      icon: {fileID: 0}
+      grade: 0
+      requiredJob: 0
+    - skinName: LEFTHAND/Sword_OneHand_Epic1
+      icon: {fileID: 0}
+      grade: 0
+      requiredJob: 0
+    - skinName: LEFTHAND/Sword_OneHand_Epic2
+      icon: {fileID: 0}
+      grade: 0
+      requiredJob: 0
+    - skinName: LEFTHAND/Sword_OneHand_Epic3
+      icon: {fileID: 0}
+      grade: 0
+      requiredJob: 0
+    - skinName: LEFTHAND/Sword_OneHand_Epic4
+      icon: {fileID: 0}
+      grade: 0
+      requiredJob: 0
+    - skinName: LEFTHAND/Sword_OneHand_Legendary1
+      icon: {fileID: 0}
+      grade: 0
+      requiredJob: 0
+    - skinName: LEFTHAND/Sword_OneHand_Legendary2
+      icon: {fileID: 0}
+      grade: 0
+      requiredJob: 0
+    - skinName: LEFTHAND/Sword_OneHand_Legendary3
+      icon: {fileID: 0}
+      grade: 0
+      requiredJob: 0
+    - skinName: LEFTHAND/Sword_OneHand_Legendary4
+      icon: {fileID: 0}
+      grade: 0
+      requiredJob: 0
+    - skinName: LEFTHAND/Sword_OneHand_Rare1
+      icon: {fileID: 0}
+      grade: 0
+      requiredJob: 0
+    - skinName: LEFTHAND/Sword_OneHand_Rare2
+      icon: {fileID: 0}
+      grade: 0
+      requiredJob: 0
+    - skinName: LEFTHAND/Sword_OneHand_Rare3
+      icon: {fileID: 0}
+      grade: 0
+      requiredJob: 0
+    - skinName: LEFTHAND/Sword_OneHand_Rare4
+      icon: {fileID: 0}
+      grade: 0
+      requiredJob: 0
+    - skinName: LEFTHAND/Sword_OneHand_Uncommon1
+      icon: {fileID: 0}
+      grade: 0
+      requiredJob: 0
+    - skinName: LEFTHAND/Sword_OneHand_Uncommon2
+      icon: {fileID: 0}
+      grade: 0
+      requiredJob: 0
+    - skinName: LEFTHAND/Sword_OneHand_Uncommon3
+      icon: {fileID: 0}
+      grade: 0
+      requiredJob: 0
+    - skinName: LEFTHAND/Sword_OneHand_Uncommon4
+      icon: {fileID: 0}
+      grade: 0
+      requiredJob: 0
+    currentIndex: 1
+    availableSkins:
+    - LEFTHAND/Dagger_Common1
+    - LEFTHAND/Dagger_Common2
+    - LEFTHAND/Dagger_Common3
+    - LEFTHAND/Dagger_Common4
+    - LEFTHAND/Dagger_Epic1
+    - LEFTHAND/Dagger_Epic2
+    - LEFTHAND/Dagger_Epic3
+    - LEFTHAND/Dagger_Epic4
+    - LEFTHAND/Dagger_Legendary1
+    - LEFTHAND/Dagger_Legendary2
+    - LEFTHAND/Dagger_Legendary3
+    - LEFTHAND/Dagger_Legendary4
+    - LEFTHAND/Dagger_Rare1
+    - LEFTHAND/Dagger_Rare2
+    - LEFTHAND/Dagger_Rare3
+    - LEFTHAND/Dagger_Rare4
+    - LEFTHAND/Dagger_Uncommon1
+    - LEFTHAND/Dagger_Uncommon2
+    - LEFTHAND/Dagger_Uncommon3
+    - LEFTHAND/Dagger_Uncommon4
+    - LEFTHAND/Shield_Large_Common1
+    - LEFTHAND/Shield_Large_Common2
+    - LEFTHAND/Shield_Large_Common3
+    - LEFTHAND/Shield_Large_Epic1
+    - LEFTHAND/Shield_Large_Epic2
+    - LEFTHAND/Shield_Large_Epic3
+    - LEFTHAND/Shield_Large_Legendary1
+    - LEFTHAND/Shield_Large_Legendary2
+    - LEFTHAND/Shield_Large_Legendary3
+    - LEFTHAND/Shield_Large_Rare1
+    - LEFTHAND/Shield_Large_Rare2
+    - LEFTHAND/Shield_Large_Rare3
+    - LEFTHAND/Shield_Large_Uncommon1
+    - LEFTHAND/Shield_Large_Uncommon2
+    - LEFTHAND/Shield_Large_Uncommon3
+    - LEFTHAND/Shield_Small_Common1
+    - LEFTHAND/Shield_Small_Common2
+    - LEFTHAND/Shield_Small_Common3
+    - LEFTHAND/Shield_Small_Epic1
+    - LEFTHAND/Shield_Small_Epic2
+    - LEFTHAND/Shield_Small_Epic3
+    - LEFTHAND/Shield_Small_Legendary1
+    - LEFTHAND/Shield_Small_Legendary2
+    - LEFTHAND/Shield_Small_Legendary3
+    - LEFTHAND/Shield_Small_Rare1
+    - LEFTHAND/Shield_Small_Rare2
+    - LEFTHAND/Shield_Small_Rare3
+    - LEFTHAND/Shield_Small_Uncommon1
+    - LEFTHAND/Shield_Small_Uncommon2
+    - LEFTHAND/Shield_Small_Uncommon3
+    - LEFTHAND/Spear_OneHand_Common1
+    - LEFTHAND/Spear_OneHand_Common2
+    - LEFTHAND/Spear_OneHand_Common3
+    - LEFTHAND/Spear_OneHand_Common4
+    - LEFTHAND/Spear_OneHand_Epic1
+    - LEFTHAND/Spear_OneHand_Epic2
+    - LEFTHAND/Spear_OneHand_Epic3
+    - LEFTHAND/Spear_OneHand_Epic4
+    - LEFTHAND/Spear_OneHand_Legendary1
+    - LEFTHAND/Spear_OneHand_Legendary2
+    - LEFTHAND/Spear_OneHand_Legendary3
+    - LEFTHAND/Spear_OneHand_Legendary4
+    - LEFTHAND/Spear_OneHand_Rare1
+    - LEFTHAND/Spear_OneHand_Rare2
+    - LEFTHAND/Spear_OneHand_Rare3
+    - LEFTHAND/Spear_OneHand_Rare4
+    - LEFTHAND/Spear_OneHand_Uncommon1
+    - LEFTHAND/Spear_OneHand_Uncommon2
+    - LEFTHAND/Spear_OneHand_Uncommon3
+    - LEFTHAND/Spear_OneHand_Uncommon4
+    - LEFTHAND/Sword_OneHand_Common1
+    - LEFTHAND/Sword_OneHand_Common2
+    - LEFTHAND/Sword_OneHand_Common3
+    - LEFTHAND/Sword_OneHand_Common4
+    - LEFTHAND/Sword_OneHand_Epic1
+    - LEFTHAND/Sword_OneHand_Epic2
+    - LEFTHAND/Sword_OneHand_Epic3
+    - LEFTHAND/Sword_OneHand_Epic4
+    - LEFTHAND/Sword_OneHand_Legendary1
+    - LEFTHAND/Sword_OneHand_Legendary2
+    - LEFTHAND/Sword_OneHand_Legendary3
+    - LEFTHAND/Sword_OneHand_Legendary4
+    - LEFTHAND/Sword_OneHand_Rare1
+    - LEFTHAND/Sword_OneHand_Rare2
+    - LEFTHAND/Sword_OneHand_Rare3
+    - LEFTHAND/Sword_OneHand_Rare4
+    - LEFTHAND/Sword_OneHand_Uncommon1
+    - LEFTHAND/Sword_OneHand_Uncommon2
+    - LEFTHAND/Sword_OneHand_Uncommon3
+    - LEFTHAND/Sword_OneHand_Uncommon4
+  - categoryName: etc
+    skinPrefix: 
+    manualIcons: []
+    currentIndex: 1
+    availableSkins: []

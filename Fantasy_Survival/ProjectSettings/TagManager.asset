@@ -1,0 +1,64 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!78 &1
+TagManager:
+  serializedVersion: 3
+  tags:
+  - Enemy
+  - Obstacle
+  - Lava
+  - GameManager
+  layers:
+  - Default
+  - TransparentFX
+  - Ignore Raycast
+  - BackGround
+  - Water
+  - UI
+  - Character
+  - Enemy
+  - BackGround_Front
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  m_SortingLayers:
+  - name: BackGround
+    uniqueID: 2529168725
+    locked: 0
+  - name: Default
+    uniqueID: 0
+    locked: 0
+  - name: Character
+    uniqueID: 350954251
+    locked: 0
+  - name: Enemy
+    uniqueID: 1514965111
+    locked: 0
+  - name: BackGround_Front
+    uniqueID: 3187303781
+    locked: 0
+  - name: UI
+    uniqueID: 4047968713
+    locked: 0
+  m_RenderingLayers:
+  - Default

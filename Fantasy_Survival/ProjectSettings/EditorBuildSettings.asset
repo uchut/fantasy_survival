@@ -1,0 +1,28 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1045 &1
+EditorBuildSettings:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Scenes:
+  - enabled: 1
+    path: Assets/Scenes/LoginScene/LoginScene.unity
+    guid: 681de6f7868e165468e0c77cc7e5eb39
+  - enabled: 1
+    path: Assets/Scenes/LoadingScene.unity
+    guid: 8fe2d91c983bc44c488025fa4c5cdc57
+  - enabled: 1
+    path: Assets/Scenes/MainScene/MainScene.unity
+    guid: 8272fdf1e79f6fc4ea0302ce4644c216
+  - enabled: 1
+    path: Assets/Scenes/BattleMap/BattleScene1.unity
+    guid: 30548c6c48db7c64e9d9ac2d463f9a25
+  - enabled: 1
+    path: Assets/Scenes/CreateCharacter_Script/CreateCharacter.unity
+    guid: f9764cdf752d76140a7bce73ebffd5c4
+  - enabled: 1
+    path: Assets/Scenes/CharacterCustomization_Script/CharacterCustomization.unity
+    guid: 7fa778126d5e4b845aacce4e7b81a24f
+  m_configObjects:
+    com.unity.input.settings.actions: {fileID: -944628639613478452, guid: 2bcd2660ca9b64942af0de543d8d7100, type: 3}
+  m_UseUCBPForAssetBundles: 0

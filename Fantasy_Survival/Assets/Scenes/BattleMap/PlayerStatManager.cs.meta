@@ -1,0 +1,12 @@
+fileFormatVersion: 2
+guid: 9fdbcfbe94e558f4e9678a716bfea294
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences:
+  - playerHealthBarPrefab: {fileID: 4266651876240828309, guid: 36e59a44e8f23f6419d78a35834e01d3, type: 3}
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
